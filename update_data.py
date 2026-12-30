@@ -78,6 +78,9 @@ def calc_implied_growth(price, fcf_ps, wacc=0.10, g_term=0.025):
 def decode_fi_csv(raw_bytes):
     if raw_bytes.startswith((b"\xff\xfe", b"\xfe\xff")):
         return raw_bytes.decode("utf-16", errors="replace")
+    # FI levererar ofta UTF-16-LE utan BOM (innehåller noll-bytes i början)
+    if b"\x00" in raw_bytes[:200]:
+        return raw_bytes.decode("utf-16-le", errors="replace").lstrip("\ufeff")
     for enc in ("utf-8-sig", "cp1252", "latin-1"):
         try:
             return raw_bytes.decode(enc)
@@ -174,16 +177,30 @@ def discover_fi_short_urls():
         r = requests.get(FI_SHORT_PAGE, headers=HEADERS, timeout=20)
         if r.ok:
             html = r.text
-            # Leta efter länk med Aggregate eller Aggregerade positioner (.xlsx eller GetBlankningFile)
-            for m in re.finditer(r'href=["\']([^"\']+)["\'][^>]*>([^<]*)</a>', html, flags=re.I):
-                href, label = m.group(1), m.group(2)
-                if ("aggregate" in href.lower() or "aggregerade" in label.lower() or "getblankningfile" in href.lower()):
+            # Matcha alla <a>-taggar även när de innehåller <span>/<svg> inuti
+            for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html, flags=re.I | re.S):
+                href = m.group(1).replace("&amp;", "&").strip()
+                label = re.sub(r"<[^>]+>", " ", m.group(2)).strip().lower()
+                hl = href.lower()
+                if (
+                    "aggregate" in hl
+                    or "aggregerade" in label
+                    or "aggregerade" in hl
+                    or ("blankning" in hl and ("file" in hl or "xlsx" in hl or "excel" in hl or "download" in hl))
+                ):
                     if href.startswith("/"):
                         href = "https://www.fi.se" + href
                     elif not href.startswith("http"):
                         href = FI_SHORT_PAGE.rstrip("/") + "/" + href.lstrip("/")
                     if href not in urls:
                         urls.append(href)
+            # Sök även efter eventuella direkta .xlsx-länkar på sidan
+            for href in re.findall(r'["\']([^"\']*\.xlsx[^"\']*)["\']', html, flags=re.I):
+                href = href.replace("&amp;", "&").strip()
+                if href.startswith("/"):
+                    href = "https://www.fi.se" + href
+                if href.startswith("http") and href not in urls:
+                    urls.append(href)
     except Exception as exc:
         print(f"[WARN] Kunde inte läsa FI Blankningssida: {exc}")
     for fb in FI_SHORT_FALLBACKS:
