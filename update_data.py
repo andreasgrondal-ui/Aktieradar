@@ -244,7 +244,7 @@ def parse_fi_short_table(html_text):
     if parser.headers:
         for i, h in enumerate(parser.headers):
             hl = h.lower()
-            if "emittent" in hl or "issuer name" in hl:
+            if ("emittentens namn" in hl or "issuer name" in hl) or ("emittent" in hl and "lei" not in hl):
                 name_idx = i
             if "%" in hl or "summa" in hl or "sum short" in hl:
                 pct_idx = i
