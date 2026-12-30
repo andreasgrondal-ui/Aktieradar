@@ -33,11 +33,6 @@ FI_INSIDER_CSV = (
     "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search"
     "?SearchFunctionType=Insyn&button=export"
 )
-FI_SHORT_PAGE = "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/"
-FI_SHORT_FALLBACKS = [
-    "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/GetBlankningFile?fileType=Aggregate",
-    "https://www.fi.se/sv/vara-register/blankningsregistret/GetBlankningFile?fileType=Aggregate",
-]
 MFN_RSS_URL = "https://mfn.se/all/s.rss"
 HEADERS = {"User-Agent": "Aktieradar-Privat/2.0 (+https://github.com/andreasgrondal-ui/Aktieradar)"}
 
@@ -171,71 +166,155 @@ def extract_company_insiders(ins_df, fi_name):
     return trades[:8], round(net_sek), len(buyers), c_suite_buy
 
 
-def discover_fi_short_urls():
-    urls = []
-    try:
-        r = requests.get(FI_SHORT_PAGE, headers=HEADERS, timeout=20)
-        if r.ok:
-            html = r.text
-            # Matcha alla <a>-taggar även när de innehåller <span>/<svg> inuti
-            for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html, flags=re.I | re.S):
-                href = m.group(1).replace("&amp;", "&").strip()
-                label = re.sub(r"<[^>]+>", " ", m.group(2)).strip().lower()
-                hl = href.lower()
-                if (
-                    "aggregate" in hl
-                    or "aggregerade" in label
-                    or "aggregerade" in hl
-                    or ("blankning" in hl and ("file" in hl or "xlsx" in hl or "excel" in hl or "download" in hl))
-                ):
-                    if href.startswith("/"):
-                        href = "https://www.fi.se" + href
-                    elif not href.startswith("http"):
-                        href = FI_SHORT_PAGE.rstrip("/") + "/" + href.lstrip("/")
-                    if href not in urls:
-                        urls.append(href)
-            # Sök även efter eventuella direkta .xlsx-länkar på sidan
-            for href in re.findall(r'["\']([^"\']*\.xlsx[^"\']*)["\']', html, flags=re.I):
-                href = href.replace("&amp;", "&").strip()
-                if href.startswith("/"):
-                    href = "https://www.fi.se" + href
-                if href.startswith("http") and href not in urls:
-                    urls.append(href)
-    except Exception as exc:
-        print(f"[WARN] Kunde inte läsa FI Blankningssida: {exc}")
-    for fb in FI_SHORT_FALLBACKS:
-        if fb not in urls:
-            urls.append(fb)
-    return urls
+FI_SHORT_LANDING = "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/"
+FI_SHORT_PAGES = [
+    (
+        "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/",
+        "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/",
+    ),
+    (
+        "https://www.fi.se/en/our-registers/fis-marknadsregister/blankning/",
+        "https://www.fi.se/en/our-registers/fis-marknadsregister/blankning/net-short-positions/",
+    ),
+]
+FI_SHORT_XLSX_FALLBACKS = [
+    "https://www.fi.se/BlankningsRegister/GetBlankningsregisterAggregat",
+]
+
+
+def parse_fi_short_table(html_text):
+    """Extraherar alla rader ur FI:s #aktuella-tabell (Emittentens namn + Summa blankning %)."""
+    from html.parser import HTMLParser
+
+    class TableParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.in_target = False
+            self.in_row = False
+            self.in_cell = False
+            self.is_header = False
+            self.headers = []
+            self.rows = []
+            self.cur_row = []
+            self.cur_cell = []
+
+        def handle_starttag(self, tag, attrs):
+            attr_map = dict(attrs)
+            if tag == "table":
+                tid = (attr_map.get("id") or "").lower()
+                tcls = (attr_map.get("class") or "").lower()
+                if tid == "aktuella" or "datatable" in tcls or not self.rows:
+                    self.in_target = True
+            elif self.in_target and tag == "tr":
+                self.in_row = True
+                self.cur_row = []
+                self.is_header = False
+            elif self.in_row and tag in ("td", "th"):
+                self.in_cell = True
+                self.cur_cell = []
+                if tag == "th":
+                    self.is_header = True
+
+        def handle_endtag(self, tag):
+            if tag == "table" and self.in_target:
+                self.in_target = False
+            elif self.in_row and tag in ("td", "th") and self.in_cell:
+                self.in_cell = False
+                txt = re.sub(r"\s+", " ", "".join(self.cur_cell)).strip()
+                self.cur_row.append(txt)
+            elif self.in_target and tag == "tr" and self.in_row:
+                self.in_row = False
+                if self.cur_row:
+                    if self.is_header and not self.headers:
+                        self.headers = self.cur_row
+                    elif not self.is_header:
+                        self.rows.append(self.cur_row)
+
+        def handle_data(self, data):
+            if self.in_cell:
+                self.cur_cell.append(data)
+
+    parser = TableParser()
+    parser.feed(html_text)
+    if not parser.rows:
+        return {}
+
+    name_idx = 0
+    pct_idx = len(parser.rows[0]) - 1
+    if parser.headers:
+        for i, h in enumerate(parser.headers):
+            hl = h.lower()
+            if "emittent" in hl or "issuer name" in hl:
+                name_idx = i
+            if "%" in hl or "summa" in hl or "sum short" in hl:
+                pct_idx = i
+
+    parsed = {}
+    for row in parser.rows:
+        if len(row) <= max(name_idx, pct_idx):
+            continue
+        name = row[name_idx].strip().lower()
+        val = parse_sv_float(row[pct_idx])
+        if name and val is not None:
+            parsed[name] = float(val)
+    return parsed
 
 
 def fetch_fi_shorting():
     current = {}
-    for url in discover_fi_short_urls():
+    browser_headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "sv-SE,sv;q=0.9,en;q=0.8",
+    }
+
+    # 1. Primär metod: Hämta FI:s nya registersida (innehåller samtliga aggregerade positioner >= 0,1 % i #aktuella)
+    for landing_url, register_url in FI_SHORT_PAGES:
         try:
-            r = requests.get(url, headers=HEADERS, timeout=25)
-            if not r.ok or len(r.content) < 500 or b"<html" in r.content[:400].lower():
-                continue
-            raw = pd.read_excel(io.BytesIO(r.content), header=None)
-            header_idx = 5
-            for idx in range(min(15, len(raw))):
-                row_str = " ".join(str(x) for x in raw.iloc[idx].tolist()).lower()
-                if "emittent" in row_str or "position" in row_str or "%" in row_str:
-                    header_idx = idx
+            sess = requests.Session()
+            sess.headers.update(browser_headers)
+            sess.get(landing_url, timeout=20)
+            r = sess.get(register_url, headers={"Referer": landing_url}, timeout=25)
+            if r.ok and len(r.text) > 1000:
+                parsed = parse_fi_short_table(r.text)
+                if parsed:
+                    current = parsed
+                    print(f"[OK] FI Blankning (tabell): {len(current)} bolag från {register_url}")
                     break
-            df = pd.read_excel(io.BytesIO(r.content), skiprows=header_idx)
-            ncol = df.columns[0]
-            pcol = next((c for c in df.columns if "%" in str(c) or "Summa" in str(c) or "Position" in str(c)), df.columns[1])
-            for _, row in df.iterrows():
-                val = parse_sv_float(row[pcol])
-                name = str(row[ncol]).strip().lower()
-                if val is not None and name and name != "nan":
-                    current[name] = float(val)
-            if current:
-                print(f"[OK] FI Blankning: {len(current)} bolag från {url}")
-                break
+                else:
+                    print(f"[WARN] FI Blankning ({register_url}): status {r.status_code}, hittade 0 tabellrader")
+            else:
+                print(f"[WARN] FI Blankning ({register_url}): HTTP {r.status_code}")
         except Exception as exc:
-            print(f"[WARN] FI Blankning ({url}): {exc}")
+            print(f"[WARN] FI Blankning ({register_url}): {exc}")
+
+    # 2. Reservmetod: Om FI återställer aggregat-Excelfilen
+    if not current:
+        for url in FI_SHORT_XLSX_FALLBACKS:
+            try:
+                r = requests.get(url, headers=browser_headers, timeout=25)
+                if not r.ok or len(r.content) < 500 or b"<html" in r.content[:400].lower():
+                    continue
+                raw = pd.read_excel(io.BytesIO(r.content), header=None)
+                header_idx = 5
+                for idx in range(min(15, len(raw))):
+                    row_str = " ".join(str(x) for x in raw.iloc[idx].tolist()).lower()
+                    if "emittent" in row_str or "position" in row_str or "%" in row_str:
+                        header_idx = idx
+                        break
+                df = pd.read_excel(io.BytesIO(r.content), skiprows=header_idx)
+                ncol = df.columns[0]
+                pcol = next((c for c in df.columns if "%" in str(c) or "Summa" in str(c) or "Position" in str(c)), df.columns[1])
+                for _, row in df.iterrows():
+                    val = parse_sv_float(row[pcol])
+                    name = str(row[ncol]).strip().lower()
+                    if val is not None and name and name != "nan":
+                        current[name] = float(val)
+                if current:
+                    print(f"[OK] FI Blankning (xlsx): {len(current)} bolag från {url}")
+                    break
+            except Exception as exc:
+                print(f"[WARN] FI Blankning ({url}): {exc}")
 
     hist = {}
     if SNAPSHOT_FILE.exists():
