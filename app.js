@@ -639,6 +639,9 @@
       }).join("");
     }
 
+    // Sektion 3: AI-analys (Gemini) längst ned på Översikt
+    renderOverviewAi();
+
     // Uppdateringsfot
     const bm = appData.benchmark;
     const bmText = bm && Number.isFinite(bm.change1m)
@@ -650,6 +653,140 @@
     `;
 
     bindCompanyClicks();
+  }
+
+  function renderOverviewAi() {
+    const el = document.getElementById("overviewAiList");
+    const headBtn = document.getElementById("btnOverviewRunAi");
+    if (!el) return;
+
+    const { key } = getGeminiKeyInfo();
+    const top3Ids = getTop3().map(c => c.id);
+    const analyzed = appData.companies
+      .filter(c => Boolean(c.aiUpdatedAt))
+      .sort((a, b) => {
+        const aPri = isOwned(a.id) ? 0 : (top3Ids.includes(a.id) ? 1 : 2);
+        const bPri = isOwned(b.id) ? 0 : (top3Ids.includes(b.id) ? 1 : 2);
+        if (aPri !== bPri) return aPri - bPri;
+        return String(b.aiUpdatedAt || "").localeCompare(String(a.aiUpdatedAt || ""));
+      });
+
+    if (headBtn) {
+      headBtn.textContent = analyzed.length > 0 ? "Uppdatera AI-analys" : "Kör AI-analys";
+    }
+
+    if (analyzed.length === 0) {
+      el.innerHTML = key
+        ? `
+          <div class="empty-box">
+            <div>Inga Gemini AI-analyser körda ännu. Klicka nedan så analyseras dina innehav och Topp 3-kandidater direkt.</div>
+            <div class="ai-empty-actions">
+              <button class="btn btn-sm btn-primary" id="btnOverviewRunAiEmpty" type="button">Kör AI-analys nu</button>
+            </div>
+          </div>
+        `
+        : `
+          <div class="empty-box">
+            <div>Lägg in din Gemini API-nyckel (samma som i Matlistan) under <strong>Datamotor</strong> så visas AI-analyser av dina innehav och Topp 3 direkt här.</div>
+            <div class="ai-empty-actions">
+              <button class="btn btn-sm" id="btnOverviewGoToKey" type="button">Lägg in API-nyckel</button>
+            </div>
+          </div>
+        `;
+      const runEmptyBtn = document.getElementById("btnOverviewRunAiEmpty");
+      if (runEmptyBtn) runEmptyBtn.onclick = () => runBatchAi(runEmptyBtn, false);
+      const goKeyBtn = document.getElementById("btnOverviewGoToKey");
+      if (goKeyBtn) {
+        goKeyBtn.onclick = () => {
+          switchTab("engine");
+          const inp = document.getElementById("geminiKeyInput");
+          if (inp) { inp.focus(); inp.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        };
+      }
+      return;
+    }
+
+    el.innerHTML = `<div class="ai-feed-stack">` + analyzed.map(c => {
+      const owned = isOwned(c.id);
+      const isSell = c.action === "SÄLJ" || c.vetoOk === false;
+      const top3Idx = top3Ids.indexOf(c.id);
+      let badgeHtml = `<span class="pill pill-muted num">${c.buyScore || 0}/100</span>`;
+      if (owned) {
+        badgeHtml = `<span class="pill ${isSell ? "pill-red" : "pill-blue"}">${isSell ? "SÄLJ" : "Innehav"}</span>`;
+      } else if (top3Idx >= 0) {
+        badgeHtml = `<span class="pill pill-green">Köp #${top3Idx + 1}</span>`;
+      } else if (c.vetoOk === false) {
+        badgeHtml = `<span class="pill pill-red">Veto Stop</span>`;
+      }
+      const bearFirst = Array.isArray(c.bearCase) && c.bearCase.length > 0 ? c.bearCase[0] : "";
+      const timeStr = fmtDateSv(c.aiUpdatedAt);
+      return `
+        <article class="ai-feed-card" data-deep="${esc(c.id)}">
+          <div class="ai-feed-head">
+            <div class="ai-feed-title">
+              <span>${esc(c.name)}</span>
+              <span class="num text-muted" style="font-size:12px; font-weight:500;">${esc(c.ticker)}</span>
+            </div>
+            <div class="ai-feed-meta">
+              ${badgeHtml}
+              <span class="num">${esc(timeStr)}</span>
+            </div>
+          </div>
+          <p class="ai-feed-summary">${esc(c.aiSummary || "")}</p>
+          ${bearFirst ? `<div class="ai-feed-bear"><strong>Risk:</strong> ${esc(bearFirst)}</div>` : ""}
+        </article>
+      `;
+    }).join("") + `</div>`;
+  }
+
+  async function runBatchAi(triggerBtn, jumpToOverview = false) {
+    const { key } = getGeminiKeyInfo();
+    if (!key) {
+      switchTab("engine");
+      const inp = document.getElementById("geminiKeyInput");
+      if (inp) { inp.focus(); inp.scrollIntoView({ behavior: "smooth", block: "center" }); }
+      toast("Lägg först in din Gemini API-nyckel under Datamotor.");
+      return;
+    }
+    const targets = [];
+    const seen = new Set();
+    appData.holdings.forEach(h => {
+      const c = getCompany(h.companyId);
+      if (c && !seen.has(c.id)) { seen.add(c.id); targets.push(c); }
+    });
+    getTop3().forEach(c => {
+      if (!seen.has(c.id)) { seen.add(c.id); targets.push(c); }
+    });
+    if (targets.length === 0) {
+      toast("Inga bolag att analysera.");
+      return;
+    }
+    const origLabel = triggerBtn ? triggerBtn.textContent : "";
+    if (triggerBtn) triggerBtn.disabled = true;
+    let okCount = 0;
+    for (let i = 0; i < targets.length; i++) {
+      if (triggerBtn) triggerBtn.textContent = `Analyserar ${i + 1}/${targets.length}...`;
+      try {
+        await callGeminiForCompany(targets[i]);
+        okCount++;
+      } catch (err) {
+        toast(`Kunde inte analysera ${targets[i].name}: ${err.message}`);
+        break;
+      }
+    }
+    if (triggerBtn) {
+      triggerBtn.disabled = false;
+      triggerBtn.textContent = origLabel;
+    }
+    renderAll();
+    if (okCount > 0) {
+      toast(`AI-analyserade ${okCount} bolag med Gemini.`);
+      if (jumpToOverview) {
+        switchTab("overview");
+        const sec = document.getElementById("overviewAiSection");
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
   }
 
   function buildSignalHighlight(c) {
@@ -1429,45 +1566,8 @@
       toast("Gemini API-nyckel borttagen från Aktieradar.");
     };
 
-    document.getElementById("btnRunBatchAi").onclick = async () => {
-      const { key } = getGeminiKeyInfo();
-      if (!key) {
-        const inp = document.getElementById("geminiKeyInput");
-        if (inp) inp.focus();
-        toast("Lägg först in din Gemini API-nyckel ovan.");
-        return;
-      }
-      const btn = document.getElementById("btnRunBatchAi");
-      const targets = [];
-      const seen = new Set();
-      appData.holdings.forEach(h => {
-        const c = getCompany(h.companyId);
-        if (c && !seen.has(c.id)) { seen.add(c.id); targets.push(c); }
-      });
-      getTop3().forEach(c => {
-        if (!seen.has(c.id)) { seen.add(c.id); targets.push(c); }
-      });
-      if (targets.length === 0) {
-        toast("Inga bolag att analysera.");
-        return;
-      }
-      btn.disabled = true;
-      let okCount = 0;
-      for (let i = 0; i < targets.length; i++) {
-        btn.textContent = `Analyserar ${i + 1}/${targets.length}...`;
-        try {
-          await callGeminiForCompany(targets[i]);
-          okCount++;
-        } catch (err) {
-          toast(`Kunde inte analysera ${targets[i].name}: ${err.message}`);
-          break;
-        }
-      }
-      btn.disabled = false;
-      btn.textContent = "AI-analysera innehav & Topp 3";
-      renderAll();
-      if (okCount > 0) toast(`AI-analyserade ${okCount} bolag med Gemini.`);
-    };
+    document.getElementById("btnRunBatchAi").onclick = () => runBatchAi(document.getElementById("btnRunBatchAi"), true);
+    document.getElementById("btnOverviewRunAi").onclick = () => runBatchAi(document.getElementById("btnOverviewRunAi"), false);
 
     // Backup & JSON
     const fi = document.getElementById("jsonFileInput");

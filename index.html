@@ -31,7 +31,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=2.1" />
+  <link rel="stylesheet" href="style.css?v=2.2" />
 </head>
 <body>
   <div id="dropOverlay" class="drop-overlay" aria-hidden="true">
@@ -103,6 +103,14 @@
           <span class="section-meta" id="top3Meta">Veto-godkända</span>
         </div>
         <div id="top3List" class="buy-stack"></div>
+      </div>
+
+      <div class="section" id="overviewAiSection">
+        <div class="section-head">
+          <h2 class="section-title">AI-analys (Gemini)</h2>
+          <button class="btn-link" id="btnOverviewRunAi" type="button">Kör AI-analys</button>
+        </div>
+        <div id="overviewAiList"></div>
       </div>
 
       <footer class="data-footer" id="dataFooter"></footer>
@@ -516,7 +524,7 @@
     </div>
   </div>
 
-  <script src="demo-data.js?v=2.1"></script>
-  <script src="app.js?v=2.1"></script>
+  <script src="demo-data.js?v=2.2"></script>
+  <script src="app.js?v=2.2"></script>
 </body>
 </html>
