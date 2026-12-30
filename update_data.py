@@ -33,10 +33,11 @@ FI_INSIDER_CSV = (
     "https://marknadssok.fi.se/Publiceringsklient/sv-SE/Search/Search"
     "?SearchFunctionType=Insyn&button=export"
 )
-FI_SHORT_XLSX = (
-    "https://www.fi.se/sv/vara-register/blankningsregistret/GetBlankningFile"
-    "?fileType=Aggregate"
-)
+FI_SHORT_PAGE = "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/"
+FI_SHORT_FALLBACKS = [
+    "https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/GetBlankningFile?fileType=Aggregate",
+    "https://www.fi.se/sv/vara-register/blankningsregistret/GetBlankningFile?fileType=Aggregate",
+]
 MFN_RSS_URL = "https://mfn.se/all/s.rss"
 HEADERS = {"User-Agent": "Aktieradar-Privat/2.0 (+https://github.com/andreasgrondal-ui/Aktieradar)"}
 
@@ -74,20 +75,35 @@ def calc_implied_growth(price, fcf_ps, wacc=0.10, g_term=0.025):
     return round(((lo + hi) / 2.0) * 100.0, 1)
 
 
+def decode_fi_csv(raw_bytes):
+    if raw_bytes.startswith((b"\xff\xfe", b"\xfe\xff")):
+        return raw_bytes.decode("utf-16", errors="replace")
+    for enc in ("utf-8-sig", "cp1252", "latin-1"):
+        try:
+            return raw_bytes.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw_bytes.decode("latin-1", errors="replace")
+
+
 def fetch_fi_insiders(days=30):
     try:
         r = requests.get(FI_INSIDER_CSV, headers=HEADERS, timeout=25)
         r.raise_for_status()
-        df = pd.read_csv(io.BytesIO(r.content), sep=";", encoding="utf-8-sig", low_memory=False)
+        text = decode_fi_csv(r.content)
+        sep = ";" if text.count(";") >= text.count("\t") else "\t"
+        df = pd.read_csv(io.StringIO(text), sep=sep, low_memory=False)
         dcol = next((c for c in df.columns if "Publiceringsdatum" in c or "Transaktionsdatum" in c), None)
-        tcol = next((c for c in df.columns if "Karaktär" in c), None)
+        tcol = next((c for c in df.columns if "Karakt" in c), None)
         ecol = next((c for c in df.columns if "Emittent" in c), None)
         if not dcol or not tcol or not ecol:
+            print(f"[WARN] FI Insynshandel oväntade kolumner: {list(df.columns)[:8]}")
             return pd.DataFrame()
         df["_dt"] = pd.to_datetime(df[dcol], errors="coerce")
         cutoff = pd.Timestamp.now() - pd.Timedelta(days=days)
         df = df[df["_dt"] >= cutoff].copy()
         df = df[df[tcol].astype(str).str.contains("Förvärv|Avyttring", case=False, na=False)]
+        print(f"[OK] FI Insynshandel: {len(df)} transaktioner senaste {days} dagarna")
         return df
     except Exception as exc:
         print(f"[WARN] FI Insynshandel kunde inte hämtas: {exc}")
@@ -100,7 +116,7 @@ def extract_company_insiders(ins_df, fi_name):
     ecol = next((c for c in ins_df.columns if "Emittent" in c), None)
     pcol = next((c for c in ins_df.columns if "Person" in c), None)
     rcol = next((c for c in ins_df.columns if "Befattning" in c), None)
-    tcol = next((c for c in ins_df.columns if "Karaktär" in c), None)
+    tcol = next((c for c in ins_df.columns if "Karakt" in c), None)
     vcol = next((c for c in ins_df.columns if "Volym" in c), None)
     prcol = next((c for c in ins_df.columns if "Pris" in c), None)
     ccol = next((c for c in ins_df.columns if "Valuta" in c), None)
@@ -152,28 +168,57 @@ def extract_company_insiders(ins_df, fi_name):
     return trades[:8], round(net_sek), len(buyers), c_suite_buy
 
 
+def discover_fi_short_urls():
+    urls = []
+    try:
+        r = requests.get(FI_SHORT_PAGE, headers=HEADERS, timeout=20)
+        if r.ok:
+            html = r.text
+            # Leta efter länk med Aggregate eller Aggregerade positioner (.xlsx eller GetBlankningFile)
+            for m in re.finditer(r'href=["\']([^"\']+)["\'][^>]*>([^<]*)</a>', html, flags=re.I):
+                href, label = m.group(1), m.group(2)
+                if ("aggregate" in href.lower() or "aggregerade" in label.lower() or "getblankningfile" in href.lower()):
+                    if href.startswith("/"):
+                        href = "https://www.fi.se" + href
+                    elif not href.startswith("http"):
+                        href = FI_SHORT_PAGE.rstrip("/") + "/" + href.lstrip("/")
+                    if href not in urls:
+                        urls.append(href)
+    except Exception as exc:
+        print(f"[WARN] Kunde inte läsa FI Blankningssida: {exc}")
+    for fb in FI_SHORT_FALLBACKS:
+        if fb not in urls:
+            urls.append(fb)
+    return urls
+
+
 def fetch_fi_shorting():
     current = {}
-    try:
-        r = requests.get(FI_SHORT_XLSX, headers=HEADERS, timeout=25)
-        r.raise_for_status()
-        raw = pd.read_excel(io.BytesIO(r.content), header=None)
-        header_idx = 5
-        for idx in range(min(15, len(raw))):
-            row_str = " ".join(str(x) for x in raw.iloc[idx].tolist()).lower()
-            if "emittent" in row_str or "position" in row_str or "%" in row_str:
-                header_idx = idx
+    for url in discover_fi_short_urls():
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=25)
+            if not r.ok or len(r.content) < 500 or b"<html" in r.content[:400].lower():
+                continue
+            raw = pd.read_excel(io.BytesIO(r.content), header=None)
+            header_idx = 5
+            for idx in range(min(15, len(raw))):
+                row_str = " ".join(str(x) for x in raw.iloc[idx].tolist()).lower()
+                if "emittent" in row_str or "position" in row_str or "%" in row_str:
+                    header_idx = idx
+                    break
+            df = pd.read_excel(io.BytesIO(r.content), skiprows=header_idx)
+            ncol = df.columns[0]
+            pcol = next((c for c in df.columns if "%" in str(c) or "Summa" in str(c) or "Position" in str(c)), df.columns[1])
+            for _, row in df.iterrows():
+                val = parse_sv_float(row[pcol])
+                name = str(row[ncol]).strip().lower()
+                if val is not None and name and name != "nan":
+                    current[name] = float(val)
+            if current:
+                print(f"[OK] FI Blankning: {len(current)} bolag från {url}")
                 break
-        df = pd.read_excel(io.BytesIO(r.content), skiprows=header_idx)
-        ncol = df.columns[0]
-        pcol = next((c for c in df.columns if "%" in str(c) or "Summa" in str(c) or "Position" in str(c)), df.columns[1])
-        for _, row in df.iterrows():
-            val = parse_sv_float(row[pcol])
-            name = str(row[ncol]).strip().lower()
-            if val is not None and name and name != "nan":
-                current[name] = float(val)
-    except Exception as exc:
-        print(f"[WARN] FI Blankning kunde inte hämtas: {exc}")
+        except Exception as exc:
+            print(f"[WARN] FI Blankning ({url}): {exc}")
 
     hist = {}
     if SNAPSHOT_FILE.exists():

@@ -34,6 +34,7 @@ jobs:
         run: |
           git config user.name "Aktieradar Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add dashboard_data.json short_snapshots.json || true
+          [ -f dashboard_data.json ] && git add dashboard_data.json
+          [ -f short_snapshots.json ] && git add short_snapshots.json
           git diff --staged --quiet || git commit -m "Uppdatera marknadsdata $(date -u +'%Y-%m-%d')"
           git push
