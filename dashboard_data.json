@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:28:32Z",
+  "generatedAt": "2026-12-30T08:30:08Z",
   "source": "live",
   "benchmark": {
     "name": "OMXS30",
@@ -269,7 +269,7 @@
       },
       {
         "d": "2026-12-30",
-        "c": 3388.93
+        "c": 3388.47
       }
     ]
   },
@@ -280,19 +280,19 @@
       "name": "Investor AB",
       "ticker": "INVE-B.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 428.15,
+      "currentPrice": 428.25,
       "change1d": 0.3,
       "change1m": 2.6,
       "change3m": 5.3,
-      "shortPct": 0.0,
+      "shortPct": 0.15,
       "shortDiff": 0.0,
       "ocfRatio": 11.7,
       "peRatio": 6.1,
-      "marketCapMsek": 1311730,
-      "buyScore": 96,
+      "marketCapMsek": 1312036,
+      "buyScore": 88,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Positiv insynssignal med 5 köpare (+5.08 MSEK senaste 30d).",
+      "aiSummary": "Investmentbolag med blankning på 0.15 % (+0.00 pp senaste 30d). Positiv insynssignal med 5 köpare (+5.08 MSEK senaste 30d).",
       "fcfPerShare": 75.74,
       "histGrowth": -10.0,
       "priceHistory": [
@@ -470,7 +470,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 428.15
+          "c": 428.25
         }
       ],
       "veto": {
@@ -492,7 +492,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 1216.8 MSEK"
+          "text": "Dagsomsättning 1216.9 MSEK"
         }
       },
       "signals": {
@@ -504,7 +504,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.15 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -603,15 +603,15 @@
       "change1d": 0.7,
       "change1m": 9.0,
       "change3m": 9.0,
-      "shortPct": 0.0,
+      "shortPct": 4.4,
       "shortDiff": 0.0,
       "ocfRatio": 88.4,
-      "peRatio": 18.8,
+      "peRatio": 18.5,
       "marketCapMsek": 722079,
-      "buyScore": 72,
-      "action": "KÖP",
+      "buyScore": 64,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 88 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 88 % och blankning på 4.40 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 15.26,
       "histGrowth": 8.0,
       "priceHistory": [
@@ -823,7 +823,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "4.40 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -850,7 +850,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 9.8 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Aktien har registrerad blankning på 4.40 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -865,15 +865,15 @@
       "change1d": -0.3,
       "change1m": 6.9,
       "change3m": -3.3,
-      "shortPct": 0.0,
+      "shortPct": 0.7,
       "shortDiff": 0.0,
       "ocfRatio": 73.2,
       "peRatio": 34.3,
       "marketCapMsek": 953395,
-      "buyScore": 82,
+      "buyScore": 74,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 73 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.7 % FCF-tillväxt mot historiskt 15.1 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 73 % och blankning på 0.70 % (+0.00 pp). Marknaden prisar in 10.7 % FCF-tillväxt mot historiskt 15.1 % — rimlig värdering.",
       "fcfPerShare": 7.83,
       "histGrowth": 15.1,
       "priceHistory": [
@@ -1085,7 +1085,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.70 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -1112,7 +1112,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.7 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 34.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 0.70 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -1127,16 +1127,16 @@
       "change1d": 0.0,
       "change1m": 2.8,
       "change3m": 13.3,
-      "shortPct": 0.0,
+      "shortPct": 0.9,
       "shortDiff": 0.0,
       "ocfRatio": 83.7,
       "peRatio": 26.3,
-      "marketCapMsek": 446421,
-      "buyScore": 72,
-      "action": "KÖP",
+      "marketCapMsek": 0,
+      "buyScore": 64,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 84 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
-      "fcfPerShare": 18.25,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 84 % och blankning på 0.90 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 0.0,
       "histGrowth": 6.9,
       "priceHistory": [
         {
@@ -1347,7 +1347,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.90 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -1373,8 +1373,8 @@
       "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
       "redFlags": [],
       "bearCase": [
-        "Marknaden prisar in 9.0 % årlig FCF-tillväxt, högre än bolagets historiska takt (6.9 %).",
-        "Värderingen (P/E 26.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Fritt kassaflöde ger inte entydigt DCF-stöd — bedöm substansvärde och skuldsättning manuellt.",
+        "Aktien har registrerad blankning på 0.90 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -1385,19 +1385,19 @@
       "name": "Alfa Laval AB",
       "ticker": "ALFA.ST",
       "sector": "Industri",
-      "currentPrice": 547.6,
+      "currentPrice": 547.4,
       "change1d": -0.1,
       "change1m": 3.6,
       "change3m": -3.1,
-      "shortPct": 0.0,
+      "shortPct": 0.9,
       "shortDiff": 0.0,
       "ocfRatio": 74.2,
-      "peRatio": 27.7,
-      "marketCapMsek": 226337,
-      "buyScore": 67,
-      "action": "KÖP",
+      "peRatio": 27.8,
+      "marketCapMsek": 226255,
+      "buyScore": 59,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 74 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 74 % och blankning på 0.90 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 14.13,
       "histGrowth": 7.8,
       "priceHistory": [
@@ -1575,7 +1575,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 547.6
+          "c": 547.4
         }
       ],
       "veto": {
@@ -1609,7 +1609,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.90 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -1636,7 +1636,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 16.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (7.8 %).",
-        "Värderingen (P/E 27.7) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 0.90 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -1647,19 +1647,19 @@
       "name": "Addtech AB",
       "ticker": "ADDT-B.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 353.4,
-      "change1d": 0.4,
-      "change1m": 8.3,
+      "currentPrice": 353.2,
+      "change1d": 0.3,
+      "change1m": 8.2,
       "change3m": 3.6,
-      "shortPct": 0.0,
+      "shortPct": 2.39,
       "shortDiff": 0.0,
       "ocfRatio": 76.5,
       "peRatio": 40.1,
-      "marketCapMsek": 95448,
-      "buyScore": 74,
+      "marketCapMsek": 95394,
+      "buyScore": 66,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 76 % och blankning på 0.00 % (+0.00 pp). Positiv insynssignal med 1 köpare (+0.03 MSEK senaste 30d).",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 76 % och blankning på 2.39 % (+0.00 pp). Positiv insynssignal med 1 köpare (+0.03 MSEK senaste 30d).",
       "fcfPerShare": 8.99,
       "histGrowth": 8.4,
       "priceHistory": [
@@ -1837,7 +1837,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 353.4
+          "c": 353.2
         }
       ],
       "veto": {
@@ -1871,7 +1871,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "2.39 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -1898,7 +1898,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 16.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.4 %).",
-        "Värderingen (P/E 40.1) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 2.39 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -1924,19 +1924,19 @@
       "name": "Lagercrantz Group AB",
       "ticker": "LAGR-B.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 239.6,
-      "change1d": -0.3,
-      "change1m": 5.6,
-      "change3m": 6.9,
-      "shortPct": 0.0,
+      "currentPrice": 239.4,
+      "change1d": -0.4,
+      "change1m": 5.5,
+      "change3m": 6.8,
+      "shortPct": 1.4,
       "shortDiff": 0.0,
       "ocfRatio": 67.5,
-      "peRatio": 37.3,
-      "marketCapMsek": 49403,
-      "buyScore": 96,
+      "peRatio": 37.2,
+      "marketCapMsek": 49362,
+      "buyScore": 92,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 68 % och blankning på 0.00 % (+0.00 pp). Positiv insynssignal med 9 köpare (+23.96 MSEK senaste 30d).",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 68 % och blankning på 1.40 % (+0.00 pp). Positiv insynssignal med 9 köpare (+23.96 MSEK senaste 30d).",
       "fcfPerShare": 6.15,
       "histGrowth": 21.7,
       "priceHistory": [
@@ -2114,7 +2114,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 239.6
+          "c": 239.4
         }
       ],
       "veto": {
@@ -2148,7 +2148,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "1.40 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -2175,7 +2175,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 16.8 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 37.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 1.40 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -2243,19 +2243,19 @@
       "name": "Lifco AB",
       "ticker": "LIFCO-B.ST",
       "sector": "Serieförvärvare",
-      "currentPrice": 314.6,
-      "change1d": 0.3,
-      "change1m": 9.8,
-      "change3m": -0.4,
-      "shortPct": 0.0,
+      "currentPrice": 313.8,
+      "change1d": 0.0,
+      "change1m": 9.5,
+      "change3m": -0.7,
+      "shortPct": 3.5,
       "shortDiff": 0.0,
       "ocfRatio": 75.2,
-      "peRatio": 36.3,
-      "marketCapMsek": 142896,
-      "buyScore": 72,
-      "action": "KÖP",
+      "peRatio": 36.2,
+      "marketCapMsek": 142533,
+      "buyScore": 64,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 75 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 75 % och blankning på 3.50 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 10.01,
       "histGrowth": 8.3,
       "priceHistory": [
@@ -2433,7 +2433,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 314.6
+          "c": 313.8
         }
       ],
       "veto": {
@@ -2467,7 +2467,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "3.50 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -2493,8 +2493,8 @@
       "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
       "redFlags": [],
       "bearCase": [
-        "Marknaden prisar in 13.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.3 %).",
-        "Värderingen (P/E 36.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Marknaden prisar in 13.8 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.3 %).",
+        "Aktien har registrerad blankning på 3.50 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -2505,19 +2505,19 @@
       "name": "Indutrade AB",
       "ticker": "INDT.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 271.2,
-      "change1d": -0.2,
+      "currentPrice": 271.0,
+      "change1d": -0.3,
       "change1m": 2.0,
-      "change3m": 6.3,
-      "shortPct": 0.0,
+      "change3m": 6.2,
+      "shortPct": 1.7,
       "shortDiff": 0.0,
       "ocfRatio": 79.1,
-      "peRatio": 35.2,
-      "marketCapMsek": 98804,
-      "buyScore": 76,
+      "peRatio": 35.1,
+      "marketCapMsek": 98732,
+      "buyScore": 68,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 1.70 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 8.62,
       "histGrowth": 13.1,
       "priceHistory": [
@@ -2695,7 +2695,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 271.2
+          "c": 271.0
         }
       ],
       "veto": {
@@ -2729,7 +2729,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "1.70 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -2756,7 +2756,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 13.9 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 35.2) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 1.70 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -2771,15 +2771,15 @@
       "change1d": 0.3,
       "change1m": 10.1,
       "change3m": 20.2,
-      "shortPct": 0.0,
+      "shortPct": 7.76,
       "shortDiff": 0.0,
       "ocfRatio": 103.8,
       "peRatio": 36.5,
       "marketCapMsek": 90449,
-      "buyScore": 88,
+      "buyScore": 80,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 104 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 11.9 % FCF-tillväxt mot historiskt 19.7 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 104 % och blankning på 7.76 % (+0.00 pp). Marknaden prisar in 11.9 % FCF-tillväxt mot historiskt 19.7 % — rimlig värdering.",
       "fcfPerShare": 6.57,
       "histGrowth": 19.7,
       "priceHistory": [
@@ -2991,7 +2991,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "7.76 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -3018,7 +3018,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 11.9 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 36.5) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 7.76 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -3033,15 +3033,15 @@
       "change1d": 0.9,
       "change1m": 11.5,
       "change3m": 48.4,
-      "shortPct": 0.0,
+      "shortPct": 0.58,
       "shortDiff": 0.0,
       "ocfRatio": 121.0,
-      "peRatio": 119.3,
+      "peRatio": 118.6,
       "marketCapMsek": 82269,
-      "buyScore": 78,
+      "buyScore": 70,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 121 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 121 % och blankning på 0.58 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 3.52,
       "histGrowth": 30.0,
       "priceHistory": [
@@ -3253,7 +3253,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.58 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -3280,7 +3280,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 32.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (30.0 %).",
-        "Värderingen (P/E 119.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 0.58 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -3303,15 +3303,15 @@
       "change1d": 1.7,
       "change1m": 12.4,
       "change3m": -3.6,
-      "shortPct": 0.0,
+      "shortPct": 0.84,
       "shortDiff": 0.0,
       "ocfRatio": 81.4,
-      "peRatio": 32.0,
+      "peRatio": 31.3,
       "marketCapMsek": 62338,
-      "buyScore": 82,
+      "buyScore": 74,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 81 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 14.6 % FCF-tillväxt mot historiskt 30.0 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 81 % och blankning på 0.84 % (+0.00 pp). Marknaden prisar in 14.6 % FCF-tillväxt mot historiskt 30.0 % — rimlig värdering.",
       "fcfPerShare": 9.62,
       "histGrowth": 30.0,
       "priceHistory": [
@@ -3523,7 +3523,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.84 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -3550,7 +3550,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 14.6 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 32.0) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 0.84 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -3561,19 +3561,19 @@
       "name": "Vitec Software Group AB",
       "ticker": "VIT-B.ST",
       "sector": "Mjukvara",
-      "currentPrice": 294.6,
-      "change1d": 0.8,
-      "change1m": -2.1,
-      "change3m": 16.6,
-      "shortPct": 0.0,
+      "currentPrice": 293.8,
+      "change1d": 0.5,
+      "change1m": -2.3,
+      "change3m": 16.3,
+      "shortPct": 4.18,
       "shortDiff": 0.0,
       "ocfRatio": 99.5,
       "peRatio": 24.8,
-      "marketCapMsek": 11668,
-      "buyScore": 88,
+      "marketCapMsek": 11636,
+      "buyScore": 80,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 100 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.4 % FCF-tillväxt mot historiskt 14.8 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 100 % och blankning på 4.18 % (+0.00 pp). Marknaden prisar in 10.4 % FCF-tillväxt mot historiskt 14.8 % — rimlig värdering.",
       "fcfPerShare": 12.09,
       "histGrowth": 14.8,
       "priceHistory": [
@@ -3751,7 +3751,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 294.6
+          "c": 293.8
         }
       ],
       "veto": {
@@ -3785,7 +3785,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "4.18 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -3812,7 +3812,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.4 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Aktien har registrerad blankning på 4.18 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -4142,19 +4142,19 @@
       "name": "AQ Group AB",
       "ticker": "AQ.ST",
       "sector": "Industri",
-      "currentPrice": 254.6,
+      "currentPrice": 254.8,
       "change1d": 0.6,
-      "change1m": 16.0,
-      "change3m": 9.8,
-      "shortPct": 0.0,
+      "change1m": 16.1,
+      "change3m": 9.9,
+      "shortPct": 0.61,
       "shortDiff": 0.0,
       "ocfRatio": 62.8,
-      "peRatio": 31.0,
-      "marketCapMsek": 23355,
-      "buyScore": 29,
+      "peRatio": 31.3,
+      "marketCapMsek": 23374,
+      "buyScore": 21,
       "action": "UNDVIK",
       "vetoOk": false,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 63 % och blankning på 0.00 % (+0.00 pp). Ett eller flera spärrfilter har löst ut — avvakta eller granska risker.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 63 % och blankning på 0.61 % (+0.00 pp). Ett eller flera spärrfilter har löst ut — avvakta eller granska risker.",
       "fcfPerShare": 2.26,
       "histGrowth": 21.3,
       "priceHistory": [
@@ -4332,7 +4332,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 254.6
+          "c": 254.8
         }
       ],
       "veto": {
@@ -4366,7 +4366,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.61 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -4401,7 +4401,7 @@
       ],
       "bearCase": [
         "Marknaden prisar in 31.6 % årlig FCF-tillväxt, högre än bolagets historiska takt (21.3 %).",
-        "Värderingen (P/E 31.0) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 0.61 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -4424,15 +4424,15 @@
       "change1d": 0.5,
       "change1m": 9.2,
       "change3m": 10.3,
-      "shortPct": 0.0,
+      "shortPct": 7.78,
       "shortDiff": 0.0,
       "ocfRatio": 82.3,
       "peRatio": 49.7,
       "marketCapMsek": 26240,
-      "buyScore": 67,
-      "action": "KÖP",
+      "buyScore": 59,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 82 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 82 % och blankning på 7.78 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 0.83,
       "histGrowth": 17.8,
       "priceHistory": [
@@ -4644,7 +4644,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "7.78 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -4671,7 +4671,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 37.8 % årlig FCF-tillväxt, högre än bolagets historiska takt (17.8 %).",
-        "Värderingen (P/E 49.7) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 7.78 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -4682,19 +4682,19 @@
       "name": "Hemnet Group AB",
       "ticker": "HEM.ST",
       "sector": "Digital plattform",
-      "currentPrice": 47.16,
+      "currentPrice": 47.14,
       "change1d": -1.2,
       "change1m": -12.7,
-      "change3m": -26.0,
-      "shortPct": 0.0,
+      "change3m": -26.1,
+      "shortPct": 13.31,
       "shortDiff": 0.0,
       "ocfRatio": 79.3,
-      "peRatio": 12.3,
-      "marketCapMsek": 4218,
-      "buyScore": 73,
+      "peRatio": 12.4,
+      "marketCapMsek": 4216,
+      "buyScore": 65,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 13.31 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 3.91,
       "histGrowth": -10.0,
       "priceHistory": [
@@ -4872,7 +4872,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 47.16
+          "c": 47.14
         }
       ],
       "veto": {
@@ -4906,7 +4906,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "13.31 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -4933,7 +4933,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 0.8 % årlig FCF-tillväxt, högre än bolagets historiska takt (-10.0 %).",
-        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Aktien har registrerad blankning på 13.31 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -4944,19 +4944,19 @@
       "name": "Bure Equity AB",
       "ticker": "BURE.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 341.6,
-      "change1d": 1.6,
-      "change1m": 14.0,
-      "change3m": 8.9,
-      "shortPct": 0.0,
+      "currentPrice": 341.2,
+      "change1d": 1.5,
+      "change1m": 13.9,
+      "change3m": 8.8,
+      "shortPct": 0.52,
       "shortDiff": 0.0,
       "ocfRatio": 5.3,
       "peRatio": 3.9,
-      "marketCapMsek": 25345,
-      "buyScore": 91,
+      "marketCapMsek": 25420,
+      "buyScore": 83,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Positiv insynssignal med 1 köpare (+0.61 MSEK senaste 30d).",
+      "aiSummary": "Investmentbolag med blankning på 0.52 % (+0.00 pp senaste 30d). Positiv insynssignal med 1 köpare (+0.61 MSEK senaste 30d).",
       "fcfPerShare": 103.28,
       "histGrowth": 7.5,
       "priceHistory": [
@@ -5134,7 +5134,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 341.6
+          "c": 341.2
         }
       ],
       "veto": {
@@ -5168,7 +5168,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.52 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -5195,7 +5195,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver -19.0 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Aktien har registrerad blankning på 0.52 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -5214,19 +5214,19 @@
       "name": "Investment AB Latour",
       "ticker": "LATO-B.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 220.6,
+      "currentPrice": 220.7,
       "change1d": 0.5,
       "change1m": -0.8,
       "change3m": 6.2,
-      "shortPct": 0.0,
+      "shortPct": 0.1,
       "shortDiff": 0.0,
       "ocfRatio": 81.3,
       "peRatio": 19.1,
-      "marketCapMsek": 141034,
-      "buyScore": 69,
-      "action": "KÖP",
+      "marketCapMsek": 141098,
+      "buyScore": 61,
+      "action": "BEHÅLL",
       "vetoOk": true,
-      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Klarar samtliga aktiva spärrfilter.",
+      "aiSummary": "Investmentbolag med blankning på 0.10 % (+0.00 pp senaste 30d). Klarar samtliga aktiva spärrfilter.",
       "fcfPerShare": 4.66,
       "histGrowth": 6.1,
       "priceHistory": [
@@ -5404,7 +5404,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 220.6
+          "c": 220.7
         }
       ],
       "veto": {
@@ -5438,7 +5438,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "0.10 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -5476,19 +5476,19 @@
       "name": "NIBE Industrier AB",
       "ticker": "NIBE-B.ST",
       "sector": "Klimat & Energi",
-      "currentPrice": 41.46,
-      "change1d": -0.6,
-      "change1m": -8.6,
+      "currentPrice": 41.42,
+      "change1d": -0.7,
+      "change1m": -8.7,
       "change3m": -9.4,
-      "shortPct": 0.0,
+      "shortPct": 6.48,
       "shortDiff": 0.0,
       "ocfRatio": 105.5,
-      "peRatio": 28.2,
-      "marketCapMsek": 83586,
-      "buyScore": 82,
+      "peRatio": 28.6,
+      "marketCapMsek": 83505,
+      "buyScore": 74,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 106 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.3 % FCF-tillväxt mot historiskt 11.4 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 106 % och blankning på 6.48 % (+0.00 pp). Marknaden prisar in 10.3 % FCF-tillväxt mot historiskt 11.4 % — rimlig värdering.",
       "fcfPerShare": 1.72,
       "histGrowth": 11.4,
       "priceHistory": [
@@ -5666,7 +5666,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 41.46
+          "c": 41.42
         }
       ],
       "veto": {
@@ -5700,7 +5700,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "0.00 % (+0.00 pp)"
+          "value": "6.48 % (+0.00 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -5727,7 +5727,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.3 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 28.2) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Aktien har registrerad blankning på 6.48 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
