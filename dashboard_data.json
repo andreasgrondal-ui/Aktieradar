@@ -1,0 +1,5528 @@
+{
+  "generatedAt": "2026-12-30T08:17:10Z",
+  "source": "live",
+  "benchmark": {
+    "name": "OMXS30",
+    "ticker": "^OMX",
+    "change1m": 2.8,
+    "change3m": 3.2,
+    "history": [
+      {
+        "d": "2026-06-30",
+        "c": 3203.22
+      },
+      {
+        "d": "2026-07-02",
+        "c": 3210.41
+      },
+      {
+        "d": "2026-07-06",
+        "c": 3235.53
+      },
+      {
+        "d": "2026-07-08",
+        "c": 3144.48
+      },
+      {
+        "d": "2026-07-10",
+        "c": 3177.78
+      },
+      {
+        "d": "2026-07-14",
+        "c": 3162.79
+      },
+      {
+        "d": "2026-07-16",
+        "c": 3149.52
+      },
+      {
+        "d": "2026-07-20",
+        "c": 3134.0
+      },
+      {
+        "d": "2026-07-22",
+        "c": 3186.12
+      },
+      {
+        "d": "2026-07-24",
+        "c": 3199.62
+      },
+      {
+        "d": "2026-07-28",
+        "c": 3224.22
+      },
+      {
+        "d": "2026-07-30",
+        "c": 3233.44
+      },
+      {
+        "d": "2026-08-03",
+        "c": 3274.43
+      },
+      {
+        "d": "2026-08-05",
+        "c": 3326.93
+      },
+      {
+        "d": "2026-08-07",
+        "c": 3312.34
+      },
+      {
+        "d": "2026-08-11",
+        "c": 3297.0
+      },
+      {
+        "d": "2026-08-13",
+        "c": 3281.46
+      },
+      {
+        "d": "2026-08-17",
+        "c": 3266.3
+      },
+      {
+        "d": "2026-08-19",
+        "c": 3243.81
+      },
+      {
+        "d": "2026-08-21",
+        "c": 3292.34
+      },
+      {
+        "d": "2026-08-25",
+        "c": 3318.26
+      },
+      {
+        "d": "2026-08-27",
+        "c": 3321.44
+      },
+      {
+        "d": "2026-08-31",
+        "c": 3309.18
+      },
+      {
+        "d": "2026-09-02",
+        "c": 3245.69
+      },
+      {
+        "d": "2026-09-04",
+        "c": 3284.08
+      },
+      {
+        "d": "2026-09-08",
+        "c": 3312.12
+      },
+      {
+        "d": "2026-09-10",
+        "c": 3244.98
+      },
+      {
+        "d": "2026-09-14",
+        "c": 3219.82
+      },
+      {
+        "d": "2026-09-16",
+        "c": 3250.63
+      },
+      {
+        "d": "2026-09-18",
+        "c": 3264.33
+      },
+      {
+        "d": "2026-09-22",
+        "c": 3335.94
+      },
+      {
+        "d": "2026-09-24",
+        "c": 3271.26
+      },
+      {
+        "d": "2026-09-28",
+        "c": 3280.15
+      },
+      {
+        "d": "2026-09-30",
+        "c": 3268.98
+      },
+      {
+        "d": "2026-10-02",
+        "c": 3260.51
+      },
+      {
+        "d": "2026-10-06",
+        "c": 3282.94
+      },
+      {
+        "d": "2026-10-08",
+        "c": 3202.44
+      },
+      {
+        "d": "2026-10-12",
+        "c": 3269.79
+      },
+      {
+        "d": "2026-10-14",
+        "c": 3276.27
+      },
+      {
+        "d": "2026-10-16",
+        "c": 3296.84
+      },
+      {
+        "d": "2026-10-20",
+        "c": 3238.64
+      },
+      {
+        "d": "2026-10-22",
+        "c": 3162.78
+      },
+      {
+        "d": "2026-10-26",
+        "c": 3225.43
+      },
+      {
+        "d": "2026-10-28",
+        "c": 3267.33
+      },
+      {
+        "d": "2026-10-30",
+        "c": 3271.4
+      },
+      {
+        "d": "2026-11-03",
+        "c": 3284.44
+      },
+      {
+        "d": "2026-11-05",
+        "c": 3301.09
+      },
+      {
+        "d": "2026-11-09",
+        "c": 3309.85
+      },
+      {
+        "d": "2026-11-11",
+        "c": 3360.01
+      },
+      {
+        "d": "2026-11-13",
+        "c": 3356.87
+      },
+      {
+        "d": "2026-11-17",
+        "c": 3287.48
+      },
+      {
+        "d": "2026-11-19",
+        "c": 3256.72
+      },
+      {
+        "d": "2026-11-23",
+        "c": 3261.32
+      },
+      {
+        "d": "2026-11-25",
+        "c": 3188.11
+      },
+      {
+        "d": "2026-11-27",
+        "c": 3297.69
+      },
+      {
+        "d": "2026-12-01",
+        "c": 3312.21
+      },
+      {
+        "d": "2026-12-03",
+        "c": 3362.48
+      },
+      {
+        "d": "2026-12-07",
+        "c": 3357.02
+      },
+      {
+        "d": "2026-12-09",
+        "c": 3362.29
+      },
+      {
+        "d": "2026-12-11",
+        "c": 3287.94
+      },
+      {
+        "d": "2026-12-15",
+        "c": 3247.02
+      },
+      {
+        "d": "2026-12-17",
+        "c": 3245.44
+      },
+      {
+        "d": "2026-12-21",
+        "c": 3303.51
+      },
+      {
+        "d": "2026-12-23",
+        "c": 3364.91
+      },
+      {
+        "d": "2026-12-29",
+        "c": 3380.52
+      },
+      {
+        "d": "2026-12-30",
+        "c": 3390.26
+      }
+    ]
+  },
+  "holdings": [],
+  "companies": [
+    {
+      "id": "inve",
+      "name": "Investor AB",
+      "ticker": "INVE-B.ST",
+      "sector": "Investmentbolag",
+      "currentPrice": 428.5,
+      "change1d": 0.4,
+      "change1m": 2.6,
+      "change3m": 5.4,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 11.7,
+      "peRatio": 6.1,
+      "marketCapMsek": 1312802,
+      "buyScore": 78,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Marknaden prisar in -10.2 % FCF-tillväxt mot historiskt -10.0 % — rimlig värdering.",
+      "fcfPerShare": 75.74,
+      "histGrowth": -10.0,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 401.07
+        },
+        {
+          "d": "2026-07-03",
+          "c": 404.3
+        },
+        {
+          "d": "2026-07-08",
+          "c": 390.5
+        },
+        {
+          "d": "2026-07-13",
+          "c": 389.81
+        },
+        {
+          "d": "2026-07-16",
+          "c": 392.85
+        },
+        {
+          "d": "2026-07-21",
+          "c": 394.54
+        },
+        {
+          "d": "2026-07-24",
+          "c": 402.01
+        },
+        {
+          "d": "2026-07-29",
+          "c": 405.5
+        },
+        {
+          "d": "2026-08-03",
+          "c": 414.47
+        },
+        {
+          "d": "2026-08-06",
+          "c": 422.14
+        },
+        {
+          "d": "2026-08-11",
+          "c": 417.8
+        },
+        {
+          "d": "2026-08-14",
+          "c": 411.13
+        },
+        {
+          "d": "2026-08-19",
+          "c": 408.69
+        },
+        {
+          "d": "2026-08-24",
+          "c": 411.03
+        },
+        {
+          "d": "2026-08-27",
+          "c": 413.37
+        },
+        {
+          "d": "2026-09-01",
+          "c": 407.79
+        },
+        {
+          "d": "2026-09-04",
+          "c": 406.55
+        },
+        {
+          "d": "2026-09-09",
+          "c": 401.22
+        },
+        {
+          "d": "2026-09-14",
+          "c": 397.63
+        },
+        {
+          "d": "2026-09-17",
+          "c": 404.65
+        },
+        {
+          "d": "2026-09-22",
+          "c": 407.94
+        },
+        {
+          "d": "2026-09-25",
+          "c": 409.93
+        },
+        {
+          "d": "2026-09-30",
+          "c": 404.3
+        },
+        {
+          "d": "2026-10-05",
+          "c": 402.31
+        },
+        {
+          "d": "2026-10-08",
+          "c": 405.05
+        },
+        {
+          "d": "2026-10-13",
+          "c": 414.62
+        },
+        {
+          "d": "2026-10-16",
+          "c": 421.04
+        },
+        {
+          "d": "2026-10-21",
+          "c": 417.31
+        },
+        {
+          "d": "2026-10-26",
+          "c": 416.91
+        },
+        {
+          "d": "2026-10-29",
+          "c": 425.03
+        },
+        {
+          "d": "2026-11-03",
+          "c": 426.92
+        },
+        {
+          "d": "2026-11-06",
+          "c": 428.15
+        },
+        {
+          "d": "2026-11-11",
+          "c": 435.25
+        },
+        {
+          "d": "2026-11-16",
+          "c": 436.0
+        },
+        {
+          "d": "2026-11-19",
+          "c": 420.35
+        },
+        {
+          "d": "2026-11-24",
+          "c": 414.05
+        },
+        {
+          "d": "2026-11-27",
+          "c": 422.0
+        },
+        {
+          "d": "2026-12-02",
+          "c": 417.65
+        },
+        {
+          "d": "2026-12-07",
+          "c": 419.55
+        },
+        {
+          "d": "2026-12-10",
+          "c": 409.1
+        },
+        {
+          "d": "2026-12-15",
+          "c": 407.3
+        },
+        {
+          "d": "2026-12-18",
+          "c": 415.75
+        },
+        {
+          "d": "2026-12-23",
+          "c": 426.15
+        },
+        {
+          "d": "2026-12-30",
+          "c": 428.5
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "Investmentbolag (OK)"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 1215.5 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "Substansvärde / Utdelning"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver -10.2 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "volv",
+      "name": "AB Volvo",
+      "ticker": "VOLV-B.ST",
+      "sector": "Industri",
+      "currentPrice": 354.9,
+      "change1d": 0.6,
+      "change1m": 9.0,
+      "change3m": 8.9,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 88.4,
+      "peRatio": 18.5,
+      "marketCapMsek": 721672,
+      "buyScore": 72,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 88 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 15.26,
+      "histGrowth": 8.0,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 329.5
+        },
+        {
+          "d": "2026-07-03",
+          "c": 337.7
+        },
+        {
+          "d": "2026-07-08",
+          "c": 333.7
+        },
+        {
+          "d": "2026-07-13",
+          "c": 335.3
+        },
+        {
+          "d": "2026-07-16",
+          "c": 341.3
+        },
+        {
+          "d": "2026-07-21",
+          "c": 339.5
+        },
+        {
+          "d": "2026-07-24",
+          "c": 354.8
+        },
+        {
+          "d": "2026-07-29",
+          "c": 364.1
+        },
+        {
+          "d": "2026-08-03",
+          "c": 369.4
+        },
+        {
+          "d": "2026-08-06",
+          "c": 362.0
+        },
+        {
+          "d": "2026-08-11",
+          "c": 350.0
+        },
+        {
+          "d": "2026-08-14",
+          "c": 340.2
+        },
+        {
+          "d": "2026-08-19",
+          "c": 338.2
+        },
+        {
+          "d": "2026-08-24",
+          "c": 347.0
+        },
+        {
+          "d": "2026-08-27",
+          "c": 346.4
+        },
+        {
+          "d": "2026-09-01",
+          "c": 345.0
+        },
+        {
+          "d": "2026-09-04",
+          "c": 348.5
+        },
+        {
+          "d": "2026-09-09",
+          "c": 341.0
+        },
+        {
+          "d": "2026-09-14",
+          "c": 335.4
+        },
+        {
+          "d": "2026-09-17",
+          "c": 337.8
+        },
+        {
+          "d": "2026-09-22",
+          "c": 333.6
+        },
+        {
+          "d": "2026-09-25",
+          "c": 325.2
+        },
+        {
+          "d": "2026-09-30",
+          "c": 322.6
+        },
+        {
+          "d": "2026-10-05",
+          "c": 312.6
+        },
+        {
+          "d": "2026-10-08",
+          "c": 309.5
+        },
+        {
+          "d": "2026-10-13",
+          "c": 315.6
+        },
+        {
+          "d": "2026-10-16",
+          "c": 325.4
+        },
+        {
+          "d": "2026-10-21",
+          "c": 320.6
+        },
+        {
+          "d": "2026-10-26",
+          "c": 311.9
+        },
+        {
+          "d": "2026-10-29",
+          "c": 310.1
+        },
+        {
+          "d": "2026-11-03",
+          "c": 308.1
+        },
+        {
+          "d": "2026-11-06",
+          "c": 312.8
+        },
+        {
+          "d": "2026-11-11",
+          "c": 323.1
+        },
+        {
+          "d": "2026-11-16",
+          "c": 322.7
+        },
+        {
+          "d": "2026-11-19",
+          "c": 320.2
+        },
+        {
+          "d": "2026-11-24",
+          "c": 311.5
+        },
+        {
+          "d": "2026-11-27",
+          "c": 333.0
+        },
+        {
+          "d": "2026-12-02",
+          "c": 336.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 346.1
+        },
+        {
+          "d": "2026-12-10",
+          "c": 341.6
+        },
+        {
+          "d": "2026-12-15",
+          "c": 335.8
+        },
+        {
+          "d": "2026-12-18",
+          "c": 335.1
+        },
+        {
+          "d": "2026-12-23",
+          "c": 353.2
+        },
+        {
+          "d": "2026-12-30",
+          "c": 354.9
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 88 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 1023.2 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 88 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 9.8 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "atco",
+      "name": "Atlas Copco AB",
+      "ticker": "ATCO-A.ST",
+      "sector": "Industri",
+      "currentPrice": 195.45,
+      "change1d": -0.3,
+      "change1m": 6.9,
+      "change3m": -3.3,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 73.2,
+      "peRatio": 34.3,
+      "marketCapMsek": 953883,
+      "buyScore": 82,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 73 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.7 % FCF-tillväxt mot historiskt 15.1 % — rimlig värdering.",
+      "fcfPerShare": 7.83,
+      "histGrowth": 15.1,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 194.69
+        },
+        {
+          "d": "2026-07-03",
+          "c": 195.94
+        },
+        {
+          "d": "2026-07-08",
+          "c": 183.93
+        },
+        {
+          "d": "2026-07-13",
+          "c": 187.6
+        },
+        {
+          "d": "2026-07-16",
+          "c": 193.7
+        },
+        {
+          "d": "2026-07-21",
+          "c": 196.13
+        },
+        {
+          "d": "2026-07-24",
+          "c": 202.39
+        },
+        {
+          "d": "2026-07-29",
+          "c": 192.66
+        },
+        {
+          "d": "2026-08-03",
+          "c": 201.59
+        },
+        {
+          "d": "2026-08-06",
+          "c": 208.84
+        },
+        {
+          "d": "2026-08-11",
+          "c": 209.93
+        },
+        {
+          "d": "2026-08-14",
+          "c": 206.85
+        },
+        {
+          "d": "2026-08-19",
+          "c": 198.71
+        },
+        {
+          "d": "2026-08-24",
+          "c": 201.89
+        },
+        {
+          "d": "2026-08-27",
+          "c": 206.95
+        },
+        {
+          "d": "2026-09-01",
+          "c": 198.02
+        },
+        {
+          "d": "2026-09-04",
+          "c": 200.3
+        },
+        {
+          "d": "2026-09-09",
+          "c": 202.59
+        },
+        {
+          "d": "2026-09-14",
+          "c": 191.82
+        },
+        {
+          "d": "2026-09-17",
+          "c": 197.67
+        },
+        {
+          "d": "2026-09-22",
+          "c": 207.45
+        },
+        {
+          "d": "2026-09-25",
+          "c": 203.88
+        },
+        {
+          "d": "2026-09-30",
+          "c": 204.77
+        },
+        {
+          "d": "2026-10-05",
+          "c": 207.25
+        },
+        {
+          "d": "2026-10-08",
+          "c": 204.17
+        },
+        {
+          "d": "2026-10-13",
+          "c": 209.04
+        },
+        {
+          "d": "2026-10-16",
+          "c": 200.7
+        },
+        {
+          "d": "2026-10-21",
+          "c": 192.85
+        },
+        {
+          "d": "2026-10-26",
+          "c": 182.3
+        },
+        {
+          "d": "2026-10-29",
+          "c": 188.35
+        },
+        {
+          "d": "2026-11-03",
+          "c": 188.7
+        },
+        {
+          "d": "2026-11-06",
+          "c": 184.1
+        },
+        {
+          "d": "2026-11-11",
+          "c": 194.65
+        },
+        {
+          "d": "2026-11-16",
+          "c": 191.9
+        },
+        {
+          "d": "2026-11-19",
+          "c": 190.25
+        },
+        {
+          "d": "2026-11-24",
+          "c": 182.8
+        },
+        {
+          "d": "2026-11-27",
+          "c": 186.0
+        },
+        {
+          "d": "2026-12-02",
+          "c": 194.1
+        },
+        {
+          "d": "2026-12-07",
+          "c": 191.85
+        },
+        {
+          "d": "2026-12-10",
+          "c": 189.95
+        },
+        {
+          "d": "2026-12-15",
+          "c": 182.75
+        },
+        {
+          "d": "2026-12-18",
+          "c": 192.35
+        },
+        {
+          "d": "2026-12-23",
+          "c": 195.65
+        },
+        {
+          "d": "2026-12-30",
+          "c": 195.45
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 73 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: -0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 931.7 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: -0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 73 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 10.7 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 34.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "assa",
+      "name": "ASSA ABLOY AB",
+      "ticker": "ASSA-B.ST",
+      "sector": "Industri",
+      "currentPrice": 401.9,
+      "change1d": 0.0,
+      "change1m": 2.8,
+      "change3m": 13.3,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 83.7,
+      "peRatio": 26.3,
+      "marketCapMsek": 0,
+      "buyScore": 72,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 84 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 0.0,
+      "histGrowth": 6.9,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 339.61
+        },
+        {
+          "d": "2026-07-03",
+          "c": 340.11
+        },
+        {
+          "d": "2026-07-08",
+          "c": 328.11
+        },
+        {
+          "d": "2026-07-13",
+          "c": 328.4
+        },
+        {
+          "d": "2026-07-16",
+          "c": 329.3
+        },
+        {
+          "d": "2026-07-21",
+          "c": 337.23
+        },
+        {
+          "d": "2026-07-24",
+          "c": 345.17
+        },
+        {
+          "d": "2026-07-29",
+          "c": 348.94
+        },
+        {
+          "d": "2026-08-03",
+          "c": 357.47
+        },
+        {
+          "d": "2026-08-06",
+          "c": 363.91
+        },
+        {
+          "d": "2026-08-11",
+          "c": 358.56
+        },
+        {
+          "d": "2026-08-14",
+          "c": 353.99
+        },
+        {
+          "d": "2026-08-19",
+          "c": 346.06
+        },
+        {
+          "d": "2026-08-24",
+          "c": 347.84
+        },
+        {
+          "d": "2026-08-27",
+          "c": 353.7
+        },
+        {
+          "d": "2026-09-01",
+          "c": 348.64
+        },
+        {
+          "d": "2026-09-04",
+          "c": 349.33
+        },
+        {
+          "d": "2026-09-09",
+          "c": 338.92
+        },
+        {
+          "d": "2026-09-14",
+          "c": 338.82
+        },
+        {
+          "d": "2026-09-17",
+          "c": 343.28
+        },
+        {
+          "d": "2026-09-22",
+          "c": 356.37
+        },
+        {
+          "d": "2026-09-25",
+          "c": 352.41
+        },
+        {
+          "d": "2026-09-30",
+          "c": 352.7
+        },
+        {
+          "d": "2026-10-05",
+          "c": 349.53
+        },
+        {
+          "d": "2026-10-08",
+          "c": 337.13
+        },
+        {
+          "d": "2026-10-13",
+          "c": 346.75
+        },
+        {
+          "d": "2026-10-16",
+          "c": 356.57
+        },
+        {
+          "d": "2026-10-21",
+          "c": 353.99
+        },
+        {
+          "d": "2026-10-26",
+          "c": 369.86
+        },
+        {
+          "d": "2026-10-29",
+          "c": 383.65
+        },
+        {
+          "d": "2026-11-03",
+          "c": 389.4
+        },
+        {
+          "d": "2026-11-06",
+          "c": 391.39
+        },
+        {
+          "d": "2026-11-11",
+          "c": 392.5
+        },
+        {
+          "d": "2026-11-16",
+          "c": 396.5
+        },
+        {
+          "d": "2026-11-19",
+          "c": 387.4
+        },
+        {
+          "d": "2026-11-24",
+          "c": 385.0
+        },
+        {
+          "d": "2026-11-27",
+          "c": 395.7
+        },
+        {
+          "d": "2026-12-02",
+          "c": 401.8
+        },
+        {
+          "d": "2026-12-07",
+          "c": 410.5
+        },
+        {
+          "d": "2026-12-10",
+          "c": 401.6
+        },
+        {
+          "d": "2026-12-15",
+          "c": 392.1
+        },
+        {
+          "d": "2026-12-18",
+          "c": 391.0
+        },
+        {
+          "d": "2026-12-23",
+          "c": 401.1
+        },
+        {
+          "d": "2026-12-30",
+          "c": 401.9
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 84 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 659.6 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 84 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Fritt kassaflöde ger inte entydigt DCF-stöd — bedöm substansvärde och skuldsättning manuellt.",
+        "Värderingen (P/E 26.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "alfa",
+      "name": "Alfa Laval AB",
+      "ticker": "ALFA.ST",
+      "sector": "Industri",
+      "currentPrice": 548.0,
+      "change1d": 0.0,
+      "change1m": 3.7,
+      "change3m": -3.0,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 74.2,
+      "peRatio": 27.8,
+      "marketCapMsek": 226503,
+      "buyScore": 67,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 74 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 14.13,
+      "histGrowth": 7.8,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 577.0
+        },
+        {
+          "d": "2026-07-03",
+          "c": 588.8
+        },
+        {
+          "d": "2026-07-08",
+          "c": 553.0
+        },
+        {
+          "d": "2026-07-13",
+          "c": 559.2
+        },
+        {
+          "d": "2026-07-16",
+          "c": 565.4
+        },
+        {
+          "d": "2026-07-21",
+          "c": 565.0
+        },
+        {
+          "d": "2026-07-24",
+          "c": 574.6
+        },
+        {
+          "d": "2026-07-29",
+          "c": 547.4
+        },
+        {
+          "d": "2026-08-03",
+          "c": 566.8
+        },
+        {
+          "d": "2026-08-06",
+          "c": 572.4
+        },
+        {
+          "d": "2026-08-11",
+          "c": 564.2
+        },
+        {
+          "d": "2026-08-14",
+          "c": 557.2
+        },
+        {
+          "d": "2026-08-19",
+          "c": 548.0
+        },
+        {
+          "d": "2026-08-24",
+          "c": 566.0
+        },
+        {
+          "d": "2026-08-27",
+          "c": 576.6
+        },
+        {
+          "d": "2026-09-01",
+          "c": 563.8
+        },
+        {
+          "d": "2026-09-04",
+          "c": 555.8
+        },
+        {
+          "d": "2026-09-09",
+          "c": 551.8
+        },
+        {
+          "d": "2026-09-14",
+          "c": 534.2
+        },
+        {
+          "d": "2026-09-17",
+          "c": 556.0
+        },
+        {
+          "d": "2026-09-22",
+          "c": 564.8
+        },
+        {
+          "d": "2026-09-25",
+          "c": 563.4
+        },
+        {
+          "d": "2026-09-30",
+          "c": 559.2
+        },
+        {
+          "d": "2026-10-05",
+          "c": 567.4
+        },
+        {
+          "d": "2026-10-08",
+          "c": 560.4
+        },
+        {
+          "d": "2026-10-13",
+          "c": 590.0
+        },
+        {
+          "d": "2026-10-16",
+          "c": 576.4
+        },
+        {
+          "d": "2026-10-21",
+          "c": 557.6
+        },
+        {
+          "d": "2026-10-26",
+          "c": 549.6
+        },
+        {
+          "d": "2026-10-29",
+          "c": 550.0
+        },
+        {
+          "d": "2026-11-03",
+          "c": 543.4
+        },
+        {
+          "d": "2026-11-06",
+          "c": 532.0
+        },
+        {
+          "d": "2026-11-11",
+          "c": 546.4
+        },
+        {
+          "d": "2026-11-16",
+          "c": 546.4
+        },
+        {
+          "d": "2026-11-19",
+          "c": 529.0
+        },
+        {
+          "d": "2026-11-24",
+          "c": 527.6
+        },
+        {
+          "d": "2026-11-27",
+          "c": 536.0
+        },
+        {
+          "d": "2026-12-02",
+          "c": 556.2
+        },
+        {
+          "d": "2026-12-07",
+          "c": 552.2
+        },
+        {
+          "d": "2026-12-10",
+          "c": 552.4
+        },
+        {
+          "d": "2026-12-15",
+          "c": 527.6
+        },
+        {
+          "d": "2026-12-18",
+          "c": 535.6
+        },
+        {
+          "d": "2026-12-23",
+          "c": 547.8
+        },
+        {
+          "d": "2026-12-30",
+          "c": 548.0
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 74 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 271.2 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 74 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 16.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (7.8 %).",
+        "Värderingen (P/E 27.8) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "addt",
+      "name": "Addtech AB",
+      "ticker": "ADDT-B.ST",
+      "sector": "Teknikhandel",
+      "currentPrice": 353.6,
+      "change1d": 0.5,
+      "change1m": 8.3,
+      "change3m": 3.7,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 76.5,
+      "peRatio": 40.1,
+      "marketCapMsek": 95502,
+      "buyScore": 67,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 76 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 8.99,
+      "histGrowth": 8.4,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 337.81
+        },
+        {
+          "d": "2026-07-03",
+          "c": 341.57
+        },
+        {
+          "d": "2026-07-08",
+          "c": 319.8
+        },
+        {
+          "d": "2026-07-13",
+          "c": 329.5
+        },
+        {
+          "d": "2026-07-16",
+          "c": 346.72
+        },
+        {
+          "d": "2026-07-21",
+          "c": 333.46
+        },
+        {
+          "d": "2026-07-24",
+          "c": 338.01
+        },
+        {
+          "d": "2026-07-29",
+          "c": 336.43
+        },
+        {
+          "d": "2026-08-03",
+          "c": 348.3
+        },
+        {
+          "d": "2026-08-06",
+          "c": 354.44
+        },
+        {
+          "d": "2026-08-11",
+          "c": 341.77
+        },
+        {
+          "d": "2026-08-14",
+          "c": 340.19
+        },
+        {
+          "d": "2026-08-19",
+          "c": 331.88
+        },
+        {
+          "d": "2026-08-24",
+          "c": 335.04
+        },
+        {
+          "d": "2026-08-27",
+          "c": 337.8
+        },
+        {
+          "d": "2026-09-01",
+          "c": 330.6
+        },
+        {
+          "d": "2026-09-04",
+          "c": 330.4
+        },
+        {
+          "d": "2026-09-09",
+          "c": 327.0
+        },
+        {
+          "d": "2026-09-14",
+          "c": 319.6
+        },
+        {
+          "d": "2026-09-17",
+          "c": 330.0
+        },
+        {
+          "d": "2026-09-22",
+          "c": 344.4
+        },
+        {
+          "d": "2026-09-25",
+          "c": 341.4
+        },
+        {
+          "d": "2026-09-30",
+          "c": 341.6
+        },
+        {
+          "d": "2026-10-05",
+          "c": 340.4
+        },
+        {
+          "d": "2026-10-08",
+          "c": 316.0
+        },
+        {
+          "d": "2026-10-13",
+          "c": 322.0
+        },
+        {
+          "d": "2026-10-16",
+          "c": 331.8
+        },
+        {
+          "d": "2026-10-21",
+          "c": 327.8
+        },
+        {
+          "d": "2026-10-26",
+          "c": 303.0
+        },
+        {
+          "d": "2026-10-29",
+          "c": 309.0
+        },
+        {
+          "d": "2026-11-03",
+          "c": 316.2
+        },
+        {
+          "d": "2026-11-06",
+          "c": 314.2
+        },
+        {
+          "d": "2026-11-11",
+          "c": 334.8
+        },
+        {
+          "d": "2026-11-16",
+          "c": 331.8
+        },
+        {
+          "d": "2026-11-19",
+          "c": 324.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 319.6
+        },
+        {
+          "d": "2026-11-27",
+          "c": 331.6
+        },
+        {
+          "d": "2026-12-02",
+          "c": 341.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 334.6
+        },
+        {
+          "d": "2026-12-10",
+          "c": 334.8
+        },
+        {
+          "d": "2026-12-15",
+          "c": 329.0
+        },
+        {
+          "d": "2026-12-18",
+          "c": 340.2
+        },
+        {
+          "d": "2026-12-23",
+          "c": 352.0
+        },
+        {
+          "d": "2026-12-30",
+          "c": 353.6
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 76 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 199.2 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 76 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 16.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.4 %).",
+        "Värderingen (P/E 40.1) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "lagr",
+      "name": "Lagercrantz Group AB",
+      "ticker": "LAGR-B.ST",
+      "sector": "Teknikhandel",
+      "currentPrice": 240.2,
+      "change1d": -0.1,
+      "change1m": 5.8,
+      "change3m": 7.1,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 67.5,
+      "peRatio": 37.4,
+      "marketCapMsek": 49527,
+      "buyScore": 82,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 68 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 16.8 % FCF-tillväxt mot historiskt 21.7 % — rimlig värdering.",
+      "fcfPerShare": 6.15,
+      "histGrowth": 21.7,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 252.02
+        },
+        {
+          "d": "2026-07-03",
+          "c": 247.27
+        },
+        {
+          "d": "2026-07-08",
+          "c": 232.63
+        },
+        {
+          "d": "2026-07-13",
+          "c": 234.81
+        },
+        {
+          "d": "2026-07-16",
+          "c": 242.72
+        },
+        {
+          "d": "2026-07-21",
+          "c": 226.5
+        },
+        {
+          "d": "2026-07-24",
+          "c": 222.54
+        },
+        {
+          "d": "2026-07-29",
+          "c": 216.21
+        },
+        {
+          "d": "2026-08-03",
+          "c": 225.31
+        },
+        {
+          "d": "2026-08-06",
+          "c": 231.84
+        },
+        {
+          "d": "2026-08-11",
+          "c": 227.88
+        },
+        {
+          "d": "2026-08-14",
+          "c": 225.91
+        },
+        {
+          "d": "2026-08-19",
+          "c": 217.4
+        },
+        {
+          "d": "2026-08-24",
+          "c": 222.74
+        },
+        {
+          "d": "2026-08-27",
+          "c": 227.6
+        },
+        {
+          "d": "2026-09-01",
+          "c": 221.8
+        },
+        {
+          "d": "2026-09-04",
+          "c": 222.6
+        },
+        {
+          "d": "2026-09-09",
+          "c": 223.0
+        },
+        {
+          "d": "2026-09-14",
+          "c": 213.2
+        },
+        {
+          "d": "2026-09-17",
+          "c": 218.6
+        },
+        {
+          "d": "2026-09-22",
+          "c": 228.6
+        },
+        {
+          "d": "2026-09-25",
+          "c": 226.0
+        },
+        {
+          "d": "2026-09-30",
+          "c": 225.4
+        },
+        {
+          "d": "2026-10-05",
+          "c": 234.6
+        },
+        {
+          "d": "2026-10-08",
+          "c": 223.8
+        },
+        {
+          "d": "2026-10-13",
+          "c": 227.2
+        },
+        {
+          "d": "2026-10-16",
+          "c": 232.6
+        },
+        {
+          "d": "2026-10-21",
+          "c": 230.4
+        },
+        {
+          "d": "2026-10-26",
+          "c": 223.8
+        },
+        {
+          "d": "2026-10-29",
+          "c": 228.8
+        },
+        {
+          "d": "2026-11-03",
+          "c": 233.0
+        },
+        {
+          "d": "2026-11-06",
+          "c": 226.2
+        },
+        {
+          "d": "2026-11-11",
+          "c": 240.6
+        },
+        {
+          "d": "2026-11-16",
+          "c": 236.2
+        },
+        {
+          "d": "2026-11-19",
+          "c": 229.2
+        },
+        {
+          "d": "2026-11-24",
+          "c": 223.8
+        },
+        {
+          "d": "2026-11-27",
+          "c": 232.2
+        },
+        {
+          "d": "2026-12-02",
+          "c": 236.8
+        },
+        {
+          "d": "2026-12-07",
+          "c": 234.2
+        },
+        {
+          "d": "2026-12-10",
+          "c": 231.0
+        },
+        {
+          "d": "2026-12-15",
+          "c": 230.2
+        },
+        {
+          "d": "2026-12-18",
+          "c": 240.0
+        },
+        {
+          "d": "2026-12-23",
+          "c": 239.8
+        },
+        {
+          "d": "2026-12-30",
+          "c": 240.2
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 68 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 63.0 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 68 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 16.8 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 37.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "lifc",
+      "name": "Lifco AB",
+      "ticker": "LIFCO-B.ST",
+      "sector": "Serieförvärvare",
+      "currentPrice": 315.4,
+      "change1d": 0.5,
+      "change1m": 10.0,
+      "change3m": -0.2,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 75.2,
+      "peRatio": 36.4,
+      "marketCapMsek": 143260,
+      "buyScore": 72,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 75 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 10.01,
+      "histGrowth": 8.3,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 317.4
+        },
+        {
+          "d": "2026-07-03",
+          "c": 328.0
+        },
+        {
+          "d": "2026-07-08",
+          "c": 313.8
+        },
+        {
+          "d": "2026-07-13",
+          "c": 323.6
+        },
+        {
+          "d": "2026-07-16",
+          "c": 334.8
+        },
+        {
+          "d": "2026-07-21",
+          "c": 311.0
+        },
+        {
+          "d": "2026-07-24",
+          "c": 312.6
+        },
+        {
+          "d": "2026-07-29",
+          "c": 321.2
+        },
+        {
+          "d": "2026-08-03",
+          "c": 328.0
+        },
+        {
+          "d": "2026-08-06",
+          "c": 331.6
+        },
+        {
+          "d": "2026-08-11",
+          "c": 323.4
+        },
+        {
+          "d": "2026-08-14",
+          "c": 318.8
+        },
+        {
+          "d": "2026-08-19",
+          "c": 313.4
+        },
+        {
+          "d": "2026-08-24",
+          "c": 316.8
+        },
+        {
+          "d": "2026-08-27",
+          "c": 316.6
+        },
+        {
+          "d": "2026-09-01",
+          "c": 314.2
+        },
+        {
+          "d": "2026-09-04",
+          "c": 314.2
+        },
+        {
+          "d": "2026-09-09",
+          "c": 306.4
+        },
+        {
+          "d": "2026-09-14",
+          "c": 303.4
+        },
+        {
+          "d": "2026-09-17",
+          "c": 306.8
+        },
+        {
+          "d": "2026-09-22",
+          "c": 316.2
+        },
+        {
+          "d": "2026-09-25",
+          "c": 317.8
+        },
+        {
+          "d": "2026-09-30",
+          "c": 318.8
+        },
+        {
+          "d": "2026-10-05",
+          "c": 323.8
+        },
+        {
+          "d": "2026-10-08",
+          "c": 310.8
+        },
+        {
+          "d": "2026-10-13",
+          "c": 319.2
+        },
+        {
+          "d": "2026-10-16",
+          "c": 329.2
+        },
+        {
+          "d": "2026-10-21",
+          "c": 324.0
+        },
+        {
+          "d": "2026-10-26",
+          "c": 274.0
+        },
+        {
+          "d": "2026-10-29",
+          "c": 278.0
+        },
+        {
+          "d": "2026-11-03",
+          "c": 279.4
+        },
+        {
+          "d": "2026-11-06",
+          "c": 283.2
+        },
+        {
+          "d": "2026-11-11",
+          "c": 288.2
+        },
+        {
+          "d": "2026-11-16",
+          "c": 290.6
+        },
+        {
+          "d": "2026-11-19",
+          "c": 283.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 282.4
+        },
+        {
+          "d": "2026-11-27",
+          "c": 287.4
+        },
+        {
+          "d": "2026-12-02",
+          "c": 289.2
+        },
+        {
+          "d": "2026-12-07",
+          "c": 291.4
+        },
+        {
+          "d": "2026-12-10",
+          "c": 291.2
+        },
+        {
+          "d": "2026-12-15",
+          "c": 293.4
+        },
+        {
+          "d": "2026-12-18",
+          "c": 304.8
+        },
+        {
+          "d": "2026-12-23",
+          "c": 314.0
+        },
+        {
+          "d": "2026-12-30",
+          "c": 315.4
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 75 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 153.3 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 75 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 13.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.3 %).",
+        "Värderingen (P/E 36.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "indt",
+      "name": "Indutrade AB",
+      "ticker": "INDT.ST",
+      "sector": "Teknikhandel",
+      "currentPrice": 271.4,
+      "change1d": -0.1,
+      "change1m": 2.1,
+      "change3m": 6.3,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 79.1,
+      "peRatio": 35.2,
+      "marketCapMsek": 98877,
+      "buyScore": 76,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 8.62,
+      "histGrowth": 13.1,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 200.4
+        },
+        {
+          "d": "2026-07-03",
+          "c": 213.8
+        },
+        {
+          "d": "2026-07-08",
+          "c": 200.4
+        },
+        {
+          "d": "2026-07-13",
+          "c": 214.2
+        },
+        {
+          "d": "2026-07-16",
+          "c": 255.0
+        },
+        {
+          "d": "2026-07-21",
+          "c": 241.2
+        },
+        {
+          "d": "2026-07-24",
+          "c": 242.4
+        },
+        {
+          "d": "2026-07-29",
+          "c": 239.0
+        },
+        {
+          "d": "2026-08-03",
+          "c": 242.8
+        },
+        {
+          "d": "2026-08-06",
+          "c": 244.6
+        },
+        {
+          "d": "2026-08-11",
+          "c": 239.8
+        },
+        {
+          "d": "2026-08-14",
+          "c": 239.4
+        },
+        {
+          "d": "2026-08-19",
+          "c": 240.8
+        },
+        {
+          "d": "2026-08-24",
+          "c": 244.8
+        },
+        {
+          "d": "2026-08-27",
+          "c": 250.4
+        },
+        {
+          "d": "2026-09-01",
+          "c": 247.2
+        },
+        {
+          "d": "2026-09-04",
+          "c": 249.6
+        },
+        {
+          "d": "2026-09-09",
+          "c": 246.0
+        },
+        {
+          "d": "2026-09-14",
+          "c": 241.6
+        },
+        {
+          "d": "2026-09-17",
+          "c": 247.8
+        },
+        {
+          "d": "2026-09-22",
+          "c": 255.8
+        },
+        {
+          "d": "2026-09-25",
+          "c": 256.4
+        },
+        {
+          "d": "2026-09-30",
+          "c": 257.2
+        },
+        {
+          "d": "2026-10-05",
+          "c": 262.0
+        },
+        {
+          "d": "2026-10-08",
+          "c": 257.6
+        },
+        {
+          "d": "2026-10-13",
+          "c": 263.6
+        },
+        {
+          "d": "2026-10-16",
+          "c": 270.8
+        },
+        {
+          "d": "2026-10-21",
+          "c": 267.2
+        },
+        {
+          "d": "2026-10-26",
+          "c": 254.2
+        },
+        {
+          "d": "2026-10-29",
+          "c": 262.4
+        },
+        {
+          "d": "2026-11-03",
+          "c": 267.2
+        },
+        {
+          "d": "2026-11-06",
+          "c": 267.2
+        },
+        {
+          "d": "2026-11-11",
+          "c": 268.2
+        },
+        {
+          "d": "2026-11-16",
+          "c": 266.0
+        },
+        {
+          "d": "2026-11-19",
+          "c": 260.8
+        },
+        {
+          "d": "2026-11-24",
+          "c": 257.6
+        },
+        {
+          "d": "2026-11-27",
+          "c": 269.6
+        },
+        {
+          "d": "2026-12-02",
+          "c": 272.6
+        },
+        {
+          "d": "2026-12-07",
+          "c": 272.4
+        },
+        {
+          "d": "2026-12-10",
+          "c": 265.8
+        },
+        {
+          "d": "2026-12-15",
+          "c": 261.6
+        },
+        {
+          "d": "2026-12-18",
+          "c": 270.0
+        },
+        {
+          "d": "2026-12-23",
+          "c": 270.6
+        },
+        {
+          "d": "2026-12-30",
+          "c": 271.4
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 79 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 99.1 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 79 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 13.9 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 35.2) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "beij",
+      "name": "Beijer Ref AB",
+      "ticker": "BEIJ-B.ST",
+      "sector": "Klimat & Kyla",
+      "currentPrice": 178.8,
+      "change1d": 0.6,
+      "change1m": 10.4,
+      "change3m": 20.5,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 103.8,
+      "peRatio": 36.6,
+      "marketCapMsek": 90652,
+      "buyScore": 88,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 104 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 11.9 % FCF-tillväxt mot historiskt 19.7 % — rimlig värdering.",
+      "fcfPerShare": 6.57,
+      "histGrowth": 19.7,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 141.31
+        },
+        {
+          "d": "2026-07-03",
+          "c": 142.6
+        },
+        {
+          "d": "2026-07-08",
+          "c": 133.94
+        },
+        {
+          "d": "2026-07-13",
+          "c": 138.42
+        },
+        {
+          "d": "2026-07-16",
+          "c": 142.8
+        },
+        {
+          "d": "2026-07-21",
+          "c": 139.81
+        },
+        {
+          "d": "2026-07-24",
+          "c": 135.73
+        },
+        {
+          "d": "2026-07-29",
+          "c": 135.54
+        },
+        {
+          "d": "2026-08-03",
+          "c": 135.54
+        },
+        {
+          "d": "2026-08-06",
+          "c": 140.81
+        },
+        {
+          "d": "2026-08-11",
+          "c": 136.03
+        },
+        {
+          "d": "2026-08-14",
+          "c": 130.26
+        },
+        {
+          "d": "2026-08-19",
+          "c": 126.38
+        },
+        {
+          "d": "2026-08-24",
+          "c": 130.36
+        },
+        {
+          "d": "2026-08-27",
+          "c": 134.74
+        },
+        {
+          "d": "2026-09-01",
+          "c": 134.94
+        },
+        {
+          "d": "2026-09-04",
+          "c": 138.22
+        },
+        {
+          "d": "2026-09-09",
+          "c": 139.71
+        },
+        {
+          "d": "2026-09-14",
+          "c": 133.05
+        },
+        {
+          "d": "2026-09-17",
+          "c": 138.32
+        },
+        {
+          "d": "2026-09-22",
+          "c": 148.47
+        },
+        {
+          "d": "2026-09-25",
+          "c": 147.38
+        },
+        {
+          "d": "2026-09-30",
+          "c": 148.57
+        },
+        {
+          "d": "2026-10-05",
+          "c": 147.87
+        },
+        {
+          "d": "2026-10-08",
+          "c": 137.53
+        },
+        {
+          "d": "2026-10-13",
+          "c": 145.39
+        },
+        {
+          "d": "2026-10-16",
+          "c": 150.66
+        },
+        {
+          "d": "2026-10-21",
+          "c": 147.38
+        },
+        {
+          "d": "2026-10-26",
+          "c": 153.1
+        },
+        {
+          "d": "2026-10-29",
+          "c": 155.0
+        },
+        {
+          "d": "2026-11-03",
+          "c": 158.3
+        },
+        {
+          "d": "2026-11-06",
+          "c": 156.3
+        },
+        {
+          "d": "2026-11-11",
+          "c": 161.3
+        },
+        {
+          "d": "2026-11-16",
+          "c": 163.5
+        },
+        {
+          "d": "2026-11-19",
+          "c": 160.4
+        },
+        {
+          "d": "2026-11-24",
+          "c": 157.4
+        },
+        {
+          "d": "2026-11-27",
+          "c": 164.5
+        },
+        {
+          "d": "2026-12-02",
+          "c": 168.9
+        },
+        {
+          "d": "2026-12-07",
+          "c": 169.7
+        },
+        {
+          "d": "2026-12-10",
+          "c": 168.3
+        },
+        {
+          "d": "2026-12-15",
+          "c": 173.1
+        },
+        {
+          "d": "2026-12-18",
+          "c": 174.5
+        },
+        {
+          "d": "2026-12-23",
+          "c": 178.9
+        },
+        {
+          "d": "2026-12-30",
+          "c": 178.8
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 104 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 173.0 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 104 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 11.9 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 36.6) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "sect",
+      "name": "Sectra AB",
+      "ticker": "SECT-B.ST",
+      "sector": "Hälsovård & Tech",
+      "currentPrice": 426.4,
+      "change1d": 0.8,
+      "change1m": 11.4,
+      "change3m": 48.2,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 121.0,
+      "peRatio": 118.4,
+      "marketCapMsek": 82153,
+      "buyScore": 78,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 121 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 3.52,
+      "histGrowth": 30.0,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 272.63
+        },
+        {
+          "d": "2026-07-03",
+          "c": 293.46
+        },
+        {
+          "d": "2026-07-08",
+          "c": 279.37
+        },
+        {
+          "d": "2026-07-13",
+          "c": 284.13
+        },
+        {
+          "d": "2026-07-16",
+          "c": 276.99
+        },
+        {
+          "d": "2026-07-21",
+          "c": 266.87
+        },
+        {
+          "d": "2026-07-24",
+          "c": 263.7
+        },
+        {
+          "d": "2026-07-29",
+          "c": 280.96
+        },
+        {
+          "d": "2026-08-03",
+          "c": 265.88
+        },
+        {
+          "d": "2026-08-06",
+          "c": 262.51
+        },
+        {
+          "d": "2026-08-11",
+          "c": 269.05
+        },
+        {
+          "d": "2026-08-14",
+          "c": 280.96
+        },
+        {
+          "d": "2026-08-19",
+          "c": 284.33
+        },
+        {
+          "d": "2026-08-24",
+          "c": 273.62
+        },
+        {
+          "d": "2026-08-27",
+          "c": 280.96
+        },
+        {
+          "d": "2026-09-01",
+          "c": 290.68
+        },
+        {
+          "d": "2026-09-04",
+          "c": 288.1
+        },
+        {
+          "d": "2026-09-09",
+          "c": 284.8
+        },
+        {
+          "d": "2026-09-14",
+          "c": 293.8
+        },
+        {
+          "d": "2026-09-17",
+          "c": 301.4
+        },
+        {
+          "d": "2026-09-22",
+          "c": 280.6
+        },
+        {
+          "d": "2026-09-25",
+          "c": 285.2
+        },
+        {
+          "d": "2026-09-30",
+          "c": 292.2
+        },
+        {
+          "d": "2026-10-05",
+          "c": 297.6
+        },
+        {
+          "d": "2026-10-08",
+          "c": 299.0
+        },
+        {
+          "d": "2026-10-13",
+          "c": 309.6
+        },
+        {
+          "d": "2026-10-16",
+          "c": 316.8
+        },
+        {
+          "d": "2026-10-21",
+          "c": 330.4
+        },
+        {
+          "d": "2026-10-26",
+          "c": 336.4
+        },
+        {
+          "d": "2026-10-29",
+          "c": 341.6
+        },
+        {
+          "d": "2026-11-03",
+          "c": 324.6
+        },
+        {
+          "d": "2026-11-06",
+          "c": 327.6
+        },
+        {
+          "d": "2026-11-11",
+          "c": 321.0
+        },
+        {
+          "d": "2026-11-16",
+          "c": 327.4
+        },
+        {
+          "d": "2026-11-19",
+          "c": 336.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 330.0
+        },
+        {
+          "d": "2026-11-27",
+          "c": 390.8
+        },
+        {
+          "d": "2026-12-02",
+          "c": 409.6
+        },
+        {
+          "d": "2026-12-07",
+          "c": 407.6
+        },
+        {
+          "d": "2026-12-10",
+          "c": 410.0
+        },
+        {
+          "d": "2026-12-15",
+          "c": 408.6
+        },
+        {
+          "d": "2026-12-18",
+          "c": 415.0
+        },
+        {
+          "d": "2026-12-23",
+          "c": 420.6
+        },
+        {
+          "d": "2026-12-30",
+          "c": 426.4
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 121 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 107.8 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 121 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 32.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (30.0 %).",
+        "Värderingen (P/E 118.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "mycr",
+      "name": "Mycronic AB",
+      "ticker": "MYCR.ST",
+      "sector": "Teknik",
+      "currentPrice": 319.8,
+      "change1d": 1.8,
+      "change1m": 12.6,
+      "change3m": -3.4,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 81.4,
+      "peRatio": 31.4,
+      "marketCapMsek": 62455,
+      "buyScore": 82,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 81 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 14.6 % FCF-tillväxt mot historiskt 30.0 % — rimlig värdering.",
+      "fcfPerShare": 9.62,
+      "histGrowth": 30.0,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 321.2
+        },
+        {
+          "d": "2026-07-03",
+          "c": 305.4
+        },
+        {
+          "d": "2026-07-08",
+          "c": 285.4
+        },
+        {
+          "d": "2026-07-13",
+          "c": 294.2
+        },
+        {
+          "d": "2026-07-16",
+          "c": 350.0
+        },
+        {
+          "d": "2026-07-21",
+          "c": 347.0
+        },
+        {
+          "d": "2026-07-24",
+          "c": 342.8
+        },
+        {
+          "d": "2026-07-29",
+          "c": 309.8
+        },
+        {
+          "d": "2026-08-03",
+          "c": 315.8
+        },
+        {
+          "d": "2026-08-06",
+          "c": 326.0
+        },
+        {
+          "d": "2026-08-11",
+          "c": 320.8
+        },
+        {
+          "d": "2026-08-14",
+          "c": 330.4
+        },
+        {
+          "d": "2026-08-19",
+          "c": 314.2
+        },
+        {
+          "d": "2026-08-24",
+          "c": 315.8
+        },
+        {
+          "d": "2026-08-27",
+          "c": 335.8
+        },
+        {
+          "d": "2026-09-01",
+          "c": 311.8
+        },
+        {
+          "d": "2026-09-04",
+          "c": 313.2
+        },
+        {
+          "d": "2026-09-09",
+          "c": 318.6
+        },
+        {
+          "d": "2026-09-14",
+          "c": 308.8
+        },
+        {
+          "d": "2026-09-17",
+          "c": 318.0
+        },
+        {
+          "d": "2026-09-22",
+          "c": 337.6
+        },
+        {
+          "d": "2026-09-25",
+          "c": 334.0
+        },
+        {
+          "d": "2026-09-30",
+          "c": 338.2
+        },
+        {
+          "d": "2026-10-05",
+          "c": 355.0
+        },
+        {
+          "d": "2026-10-08",
+          "c": 346.2
+        },
+        {
+          "d": "2026-10-13",
+          "c": 331.0
+        },
+        {
+          "d": "2026-10-16",
+          "c": 298.2
+        },
+        {
+          "d": "2026-10-21",
+          "c": 293.6
+        },
+        {
+          "d": "2026-10-26",
+          "c": 299.8
+        },
+        {
+          "d": "2026-10-29",
+          "c": 312.4
+        },
+        {
+          "d": "2026-11-03",
+          "c": 295.6
+        },
+        {
+          "d": "2026-11-06",
+          "c": 278.8
+        },
+        {
+          "d": "2026-11-11",
+          "c": 302.4
+        },
+        {
+          "d": "2026-11-16",
+          "c": 289.0
+        },
+        {
+          "d": "2026-11-19",
+          "c": 301.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 288.6
+        },
+        {
+          "d": "2026-11-27",
+          "c": 291.8
+        },
+        {
+          "d": "2026-12-02",
+          "c": 305.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 298.6
+        },
+        {
+          "d": "2026-12-10",
+          "c": 295.8
+        },
+        {
+          "d": "2026-12-15",
+          "c": 295.8
+        },
+        {
+          "d": "2026-12-18",
+          "c": 315.6
+        },
+        {
+          "d": "2026-12-23",
+          "c": 307.8
+        },
+        {
+          "d": "2026-12-30",
+          "c": 319.8
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 81 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 83.7 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 81 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 14.6 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 31.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "vitb",
+      "name": "Vitec Software Group AB",
+      "ticker": "VIT-B.ST",
+      "sector": "Mjukvara",
+      "currentPrice": 294.0,
+      "change1d": 0.6,
+      "change1m": -2.3,
+      "change3m": 16.4,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 99.5,
+      "peRatio": 24.8,
+      "marketCapMsek": 11644,
+      "buyScore": 88,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 100 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.4 % FCF-tillväxt mot historiskt 14.8 % — rimlig värdering.",
+      "fcfPerShare": 12.09,
+      "histGrowth": 14.8,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 226.68
+        },
+        {
+          "d": "2026-07-03",
+          "c": 232.25
+        },
+        {
+          "d": "2026-07-08",
+          "c": 223.51
+        },
+        {
+          "d": "2026-07-13",
+          "c": 230.66
+        },
+        {
+          "d": "2026-07-16",
+          "c": 223.51
+        },
+        {
+          "d": "2026-07-21",
+          "c": 216.75
+        },
+        {
+          "d": "2026-07-24",
+          "c": 212.38
+        },
+        {
+          "d": "2026-07-29",
+          "c": 239.2
+        },
+        {
+          "d": "2026-08-03",
+          "c": 233.04
+        },
+        {
+          "d": "2026-08-06",
+          "c": 234.23
+        },
+        {
+          "d": "2026-08-11",
+          "c": 241.98
+        },
+        {
+          "d": "2026-08-14",
+          "c": 245.76
+        },
+        {
+          "d": "2026-08-19",
+          "c": 248.14
+        },
+        {
+          "d": "2026-08-24",
+          "c": 255.09
+        },
+        {
+          "d": "2026-08-27",
+          "c": 274.56
+        },
+        {
+          "d": "2026-09-01",
+          "c": 272.58
+        },
+        {
+          "d": "2026-09-04",
+          "c": 271.78
+        },
+        {
+          "d": "2026-09-09",
+          "c": 260.26
+        },
+        {
+          "d": "2026-09-14",
+          "c": 262.44
+        },
+        {
+          "d": "2026-09-17",
+          "c": 262.84
+        },
+        {
+          "d": "2026-09-22",
+          "c": 256.09
+        },
+        {
+          "d": "2026-09-25",
+          "c": 254.2
+        },
+        {
+          "d": "2026-09-30",
+          "c": 276.93
+        },
+        {
+          "d": "2026-10-05",
+          "c": 269.15
+        },
+        {
+          "d": "2026-10-08",
+          "c": 266.96
+        },
+        {
+          "d": "2026-10-13",
+          "c": 288.49
+        },
+        {
+          "d": "2026-10-16",
+          "c": 297.66
+        },
+        {
+          "d": "2026-10-21",
+          "c": 312.02
+        },
+        {
+          "d": "2026-10-26",
+          "c": 310.22
+        },
+        {
+          "d": "2026-10-29",
+          "c": 301.65
+        },
+        {
+          "d": "2026-11-03",
+          "c": 302.05
+        },
+        {
+          "d": "2026-11-06",
+          "c": 298.86
+        },
+        {
+          "d": "2026-11-11",
+          "c": 303.04
+        },
+        {
+          "d": "2026-11-16",
+          "c": 308.63
+        },
+        {
+          "d": "2026-11-19",
+          "c": 293.27
+        },
+        {
+          "d": "2026-11-24",
+          "c": 292.88
+        },
+        {
+          "d": "2026-11-27",
+          "c": 305.83
+        },
+        {
+          "d": "2026-12-02",
+          "c": 301.25
+        },
+        {
+          "d": "2026-12-07",
+          "c": 303.64
+        },
+        {
+          "d": "2026-12-10",
+          "c": 294.67
+        },
+        {
+          "d": "2026-12-15",
+          "c": 285.5
+        },
+        {
+          "d": "2026-12-18",
+          "c": 288.89
+        },
+        {
+          "d": "2026-12-23",
+          "c": 291.0
+        },
+        {
+          "d": "2026-12-30",
+          "c": 294.0
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 100 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: -0.1 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 46.7 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: -0.1 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 100 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 10.4 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "swec",
+      "name": "Sweco AB",
+      "ticker": "SWEC-B.ST",
+      "sector": "Teknikkonsult",
+      "currentPrice": 150.7,
+      "change1d": 0.7,
+      "change1m": 7.6,
+      "change3m": 16.9,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 90.2,
+      "peRatio": 22.9,
+      "marketCapMsek": 54439,
+      "buyScore": 76,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 90 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 6.0 % FCF-tillväxt mot historiskt 6.6 % — rimlig värdering.",
+      "fcfPerShare": 8.52,
+      "histGrowth": 6.6,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 127.1
+        },
+        {
+          "d": "2026-07-03",
+          "c": 138.2
+        },
+        {
+          "d": "2026-07-08",
+          "c": 130.8
+        },
+        {
+          "d": "2026-07-13",
+          "c": 131.2
+        },
+        {
+          "d": "2026-07-16",
+          "c": 132.7
+        },
+        {
+          "d": "2026-07-21",
+          "c": 131.1
+        },
+        {
+          "d": "2026-07-24",
+          "c": 132.9
+        },
+        {
+          "d": "2026-07-29",
+          "c": 134.2
+        },
+        {
+          "d": "2026-08-03",
+          "c": 135.6
+        },
+        {
+          "d": "2026-08-06",
+          "c": 132.0
+        },
+        {
+          "d": "2026-08-11",
+          "c": 130.1
+        },
+        {
+          "d": "2026-08-14",
+          "c": 125.6
+        },
+        {
+          "d": "2026-08-19",
+          "c": 124.9
+        },
+        {
+          "d": "2026-08-24",
+          "c": 127.1
+        },
+        {
+          "d": "2026-08-27",
+          "c": 129.5
+        },
+        {
+          "d": "2026-09-01",
+          "c": 129.5
+        },
+        {
+          "d": "2026-09-04",
+          "c": 130.2
+        },
+        {
+          "d": "2026-09-09",
+          "c": 127.0
+        },
+        {
+          "d": "2026-09-14",
+          "c": 127.5
+        },
+        {
+          "d": "2026-09-17",
+          "c": 128.1
+        },
+        {
+          "d": "2026-09-22",
+          "c": 126.5
+        },
+        {
+          "d": "2026-09-25",
+          "c": 127.1
+        },
+        {
+          "d": "2026-09-30",
+          "c": 129.2
+        },
+        {
+          "d": "2026-10-05",
+          "c": 129.0
+        },
+        {
+          "d": "2026-10-08",
+          "c": 126.9
+        },
+        {
+          "d": "2026-10-13",
+          "c": 130.1
+        },
+        {
+          "d": "2026-10-16",
+          "c": 134.5
+        },
+        {
+          "d": "2026-10-21",
+          "c": 133.2
+        },
+        {
+          "d": "2026-10-26",
+          "c": 141.0
+        },
+        {
+          "d": "2026-10-29",
+          "c": 138.8
+        },
+        {
+          "d": "2026-11-03",
+          "c": 142.1
+        },
+        {
+          "d": "2026-11-06",
+          "c": 142.7
+        },
+        {
+          "d": "2026-11-11",
+          "c": 141.5
+        },
+        {
+          "d": "2026-11-16",
+          "c": 143.5
+        },
+        {
+          "d": "2026-11-19",
+          "c": 139.0
+        },
+        {
+          "d": "2026-11-24",
+          "c": 136.8
+        },
+        {
+          "d": "2026-11-27",
+          "c": 144.1
+        },
+        {
+          "d": "2026-12-02",
+          "c": 144.4
+        },
+        {
+          "d": "2026-12-07",
+          "c": 147.0
+        },
+        {
+          "d": "2026-12-10",
+          "c": 145.0
+        },
+        {
+          "d": "2026-12-15",
+          "c": 145.0
+        },
+        {
+          "d": "2026-12-18",
+          "c": 147.4
+        },
+        {
+          "d": "2026-12-23",
+          "c": 149.5
+        },
+        {
+          "d": "2026-12-30",
+          "c": 150.7
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 90 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.2 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 57.9 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "yellow",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.2 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 90 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 6.0 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "aqgr",
+      "name": "AQ Group AB",
+      "ticker": "AQ.ST",
+      "sector": "Industri",
+      "currentPrice": 254.4,
+      "change1d": 0.5,
+      "change1m": 16.0,
+      "change3m": 9.7,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 62.8,
+      "peRatio": 31.3,
+      "marketCapMsek": 23337,
+      "buyScore": 35,
+      "action": "UNDVIK",
+      "vetoOk": false,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 63 % och blankning på 0.00 % (+0.00 pp). Ett eller flera spärrfilter har löst ut — avvakta eller granska risker.",
+      "fcfPerShare": 2.26,
+      "histGrowth": 21.3,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 219.8
+        },
+        {
+          "d": "2026-07-03",
+          "c": 219.8
+        },
+        {
+          "d": "2026-07-08",
+          "c": 205.4
+        },
+        {
+          "d": "2026-07-13",
+          "c": 202.2
+        },
+        {
+          "d": "2026-07-16",
+          "c": 208.6
+        },
+        {
+          "d": "2026-07-21",
+          "c": 209.2
+        },
+        {
+          "d": "2026-07-24",
+          "c": 210.6
+        },
+        {
+          "d": "2026-07-29",
+          "c": 199.2
+        },
+        {
+          "d": "2026-08-03",
+          "c": 206.0
+        },
+        {
+          "d": "2026-08-06",
+          "c": 207.8
+        },
+        {
+          "d": "2026-08-11",
+          "c": 204.8
+        },
+        {
+          "d": "2026-08-14",
+          "c": 210.0
+        },
+        {
+          "d": "2026-08-19",
+          "c": 205.6
+        },
+        {
+          "d": "2026-08-24",
+          "c": 211.0
+        },
+        {
+          "d": "2026-08-27",
+          "c": 224.8
+        },
+        {
+          "d": "2026-09-01",
+          "c": 215.2
+        },
+        {
+          "d": "2026-09-04",
+          "c": 222.4
+        },
+        {
+          "d": "2026-09-09",
+          "c": 220.4
+        },
+        {
+          "d": "2026-09-14",
+          "c": 212.6
+        },
+        {
+          "d": "2026-09-17",
+          "c": 222.4
+        },
+        {
+          "d": "2026-09-22",
+          "c": 234.8
+        },
+        {
+          "d": "2026-09-25",
+          "c": 234.0
+        },
+        {
+          "d": "2026-09-30",
+          "c": 236.8
+        },
+        {
+          "d": "2026-10-05",
+          "c": 240.0
+        },
+        {
+          "d": "2026-10-08",
+          "c": 233.6
+        },
+        {
+          "d": "2026-10-13",
+          "c": 237.8
+        },
+        {
+          "d": "2026-10-16",
+          "c": 240.0
+        },
+        {
+          "d": "2026-10-21",
+          "c": 233.0
+        },
+        {
+          "d": "2026-10-26",
+          "c": 230.0
+        },
+        {
+          "d": "2026-10-29",
+          "c": 239.4
+        },
+        {
+          "d": "2026-11-03",
+          "c": 229.0
+        },
+        {
+          "d": "2026-11-06",
+          "c": 217.6
+        },
+        {
+          "d": "2026-11-11",
+          "c": 229.0
+        },
+        {
+          "d": "2026-11-16",
+          "c": 222.0
+        },
+        {
+          "d": "2026-11-19",
+          "c": 224.8
+        },
+        {
+          "d": "2026-11-24",
+          "c": 222.8
+        },
+        {
+          "d": "2026-11-27",
+          "c": 227.2
+        },
+        {
+          "d": "2026-12-02",
+          "c": 233.4
+        },
+        {
+          "d": "2026-12-07",
+          "c": 227.8
+        },
+        {
+          "d": "2026-12-10",
+          "c": 228.4
+        },
+        {
+          "d": "2026-12-15",
+          "c": 228.0
+        },
+        {
+          "d": "2026-12-18",
+          "c": 254.4
+        },
+        {
+          "d": "2026-12-23",
+          "c": 251.8
+        },
+        {
+          "d": "2026-12-30",
+          "c": 254.4
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": false,
+          "text": "OCF/EBITDA 63 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.3 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 22.2 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "yellow",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.3 %"
+        },
+        "cashflow": {
+          "status": "red",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 63 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [
+        {
+          "severity": "Hög",
+          "title": "Spärrfilter utlöst",
+          "note": "Minst ett av de fem spärrfiltren misslyckades. Granska kassaflöde, utspädning och blankning noga.",
+          "source": "Aktieradar Veto",
+          "quote": ""
+        }
+      ],
+      "bearCase": [
+        "Marknaden prisar in 31.6 % årlig FCF-tillväxt, högre än bolagets historiska takt (21.3 %).",
+        "Värderingen (P/E 31.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "munt",
+      "name": "Munters Group AB",
+      "ticker": "MTRS.ST",
+      "sector": "Klimat & Datacenter",
+      "currentPrice": 144.7,
+      "change1d": 1.2,
+      "change1m": 9.9,
+      "change3m": 11.0,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 82.3,
+      "peRatio": 50.1,
+      "marketCapMsek": 26414,
+      "buyScore": 67,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 82 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 0.83,
+      "histGrowth": 17.8,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 171.44
+        },
+        {
+          "d": "2026-07-03",
+          "c": 174.77
+        },
+        {
+          "d": "2026-07-08",
+          "c": 158.22
+        },
+        {
+          "d": "2026-07-13",
+          "c": 163.44
+        },
+        {
+          "d": "2026-07-16",
+          "c": 164.73
+        },
+        {
+          "d": "2026-07-21",
+          "c": 181.49
+        },
+        {
+          "d": "2026-07-24",
+          "c": 178.6
+        },
+        {
+          "d": "2026-07-29",
+          "c": 162.99
+        },
+        {
+          "d": "2026-08-03",
+          "c": 168.66
+        },
+        {
+          "d": "2026-08-06",
+          "c": 180.34
+        },
+        {
+          "d": "2026-08-11",
+          "c": 176.21
+        },
+        {
+          "d": "2026-08-14",
+          "c": 184.67
+        },
+        {
+          "d": "2026-08-19",
+          "c": 176.21
+        },
+        {
+          "d": "2026-08-24",
+          "c": 171.24
+        },
+        {
+          "d": "2026-08-27",
+          "c": 167.76
+        },
+        {
+          "d": "2026-09-01",
+          "c": 158.66
+        },
+        {
+          "d": "2026-09-04",
+          "c": 158.12
+        },
+        {
+          "d": "2026-09-09",
+          "c": 154.39
+        },
+        {
+          "d": "2026-09-14",
+          "c": 139.57
+        },
+        {
+          "d": "2026-09-17",
+          "c": 136.04
+        },
+        {
+          "d": "2026-09-22",
+          "c": 133.21
+        },
+        {
+          "d": "2026-09-25",
+          "c": 131.46
+        },
+        {
+          "d": "2026-09-30",
+          "c": 132.81
+        },
+        {
+          "d": "2026-10-05",
+          "c": 133.5
+        },
+        {
+          "d": "2026-10-08",
+          "c": 125.9
+        },
+        {
+          "d": "2026-10-13",
+          "c": 129.72
+        },
+        {
+          "d": "2026-10-16",
+          "c": 130.27
+        },
+        {
+          "d": "2026-10-21",
+          "c": 131.56
+        },
+        {
+          "d": "2026-10-26",
+          "c": 130.47
+        },
+        {
+          "d": "2026-10-29",
+          "c": 141.21
+        },
+        {
+          "d": "2026-11-03",
+          "c": 143.05
+        },
+        {
+          "d": "2026-11-06",
+          "c": 128.95
+        },
+        {
+          "d": "2026-11-11",
+          "c": 136.75
+        },
+        {
+          "d": "2026-11-16",
+          "c": 138.95
+        },
+        {
+          "d": "2026-11-19",
+          "c": 137.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 128.5
+        },
+        {
+          "d": "2026-11-27",
+          "c": 133.6
+        },
+        {
+          "d": "2026-12-02",
+          "c": 136.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 133.5
+        },
+        {
+          "d": "2026-12-10",
+          "c": 135.2
+        },
+        {
+          "d": "2026-12-15",
+          "c": 130.05
+        },
+        {
+          "d": "2026-12-18",
+          "c": 135.4
+        },
+        {
+          "d": "2026-12-23",
+          "c": 138.45
+        },
+        {
+          "d": "2026-12-30",
+          "c": 144.7
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 82 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 132.7 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 82 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 37.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (17.8 %).",
+        "Värderingen (P/E 50.1) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "hemn",
+      "name": "Hemnet Group AB",
+      "ticker": "HEM.ST",
+      "sector": "Digital plattform",
+      "currentPrice": 47.32,
+      "change1d": -0.8,
+      "change1m": -12.4,
+      "change3m": -25.8,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 79.3,
+      "peRatio": 12.4,
+      "marketCapMsek": 4232,
+      "buyScore": 73,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 79 % och blankning på 0.00 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 3.91,
+      "histGrowth": -10.0,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 72.64
+        },
+        {
+          "d": "2026-07-03",
+          "c": 86.76
+        },
+        {
+          "d": "2026-07-08",
+          "c": 81.08
+        },
+        {
+          "d": "2026-07-13",
+          "c": 79.9
+        },
+        {
+          "d": "2026-07-16",
+          "c": 80.64
+        },
+        {
+          "d": "2026-07-21",
+          "c": 85.62
+        },
+        {
+          "d": "2026-07-24",
+          "c": 84.34
+        },
+        {
+          "d": "2026-07-29",
+          "c": 92.28
+        },
+        {
+          "d": "2026-08-03",
+          "c": 82.81
+        },
+        {
+          "d": "2026-08-06",
+          "c": 80.24
+        },
+        {
+          "d": "2026-08-11",
+          "c": 93.42
+        },
+        {
+          "d": "2026-08-14",
+          "c": 102.25
+        },
+        {
+          "d": "2026-08-19",
+          "c": 99.49
+        },
+        {
+          "d": "2026-08-24",
+          "c": 95.1
+        },
+        {
+          "d": "2026-08-27",
+          "c": 100.47
+        },
+        {
+          "d": "2026-09-01",
+          "c": 89.81
+        },
+        {
+          "d": "2026-09-04",
+          "c": 86.66
+        },
+        {
+          "d": "2026-09-09",
+          "c": 78.81
+        },
+        {
+          "d": "2026-09-14",
+          "c": 73.48
+        },
+        {
+          "d": "2026-09-17",
+          "c": 74.91
+        },
+        {
+          "d": "2026-09-22",
+          "c": 69.98
+        },
+        {
+          "d": "2026-09-25",
+          "c": 62.67
+        },
+        {
+          "d": "2026-09-30",
+          "c": 67.02
+        },
+        {
+          "d": "2026-10-05",
+          "c": 66.47
+        },
+        {
+          "d": "2026-10-08",
+          "c": 66.32
+        },
+        {
+          "d": "2026-10-13",
+          "c": 68.79
+        },
+        {
+          "d": "2026-10-16",
+          "c": 73.09
+        },
+        {
+          "d": "2026-10-21",
+          "c": 72.44
+        },
+        {
+          "d": "2026-10-26",
+          "c": 72.44
+        },
+        {
+          "d": "2026-10-29",
+          "c": 70.86
+        },
+        {
+          "d": "2026-11-03",
+          "c": 70.08
+        },
+        {
+          "d": "2026-11-06",
+          "c": 73.63
+        },
+        {
+          "d": "2026-11-11",
+          "c": 72.0
+        },
+        {
+          "d": "2026-11-16",
+          "c": 58.0
+        },
+        {
+          "d": "2026-11-19",
+          "c": 50.4
+        },
+        {
+          "d": "2026-11-24",
+          "c": 51.9
+        },
+        {
+          "d": "2026-11-27",
+          "c": 56.6
+        },
+        {
+          "d": "2026-12-02",
+          "c": 50.35
+        },
+        {
+          "d": "2026-12-07",
+          "c": 49.74
+        },
+        {
+          "d": "2026-12-10",
+          "c": 48.22
+        },
+        {
+          "d": "2026-12-15",
+          "c": 49.04
+        },
+        {
+          "d": "2026-12-18",
+          "c": 46.56
+        },
+        {
+          "d": "2026-12-23",
+          "c": 48.5
+        },
+        {
+          "d": "2026-12-30",
+          "c": 47.32
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 79 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: -2.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 32.3 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: -2.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 79 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 0.8 % årlig FCF-tillväxt, högre än bolagets historiska takt (-10.0 %).",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "bure",
+      "name": "Bure Equity AB",
+      "ticker": "BURE.ST",
+      "sector": "Investmentbolag",
+      "currentPrice": 341.8,
+      "change1d": 1.7,
+      "change1m": 14.1,
+      "change3m": 9.0,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 5.3,
+      "peRatio": 3.9,
+      "marketCapMsek": 25465,
+      "buyScore": 84,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Marknaden prisar in -19.0 % FCF-tillväxt mot historiskt 7.5 % — rimlig värdering.",
+      "fcfPerShare": 103.28,
+      "histGrowth": 7.5,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 266.6
+        },
+        {
+          "d": "2026-07-03",
+          "c": 264.6
+        },
+        {
+          "d": "2026-07-08",
+          "c": 250.8
+        },
+        {
+          "d": "2026-07-13",
+          "c": 256.8
+        },
+        {
+          "d": "2026-07-16",
+          "c": 282.4
+        },
+        {
+          "d": "2026-07-21",
+          "c": 266.4
+        },
+        {
+          "d": "2026-07-24",
+          "c": 266.2
+        },
+        {
+          "d": "2026-07-29",
+          "c": 259.4
+        },
+        {
+          "d": "2026-08-03",
+          "c": 259.6
+        },
+        {
+          "d": "2026-08-06",
+          "c": 271.8
+        },
+        {
+          "d": "2026-08-11",
+          "c": 274.2
+        },
+        {
+          "d": "2026-08-14",
+          "c": 277.0
+        },
+        {
+          "d": "2026-08-19",
+          "c": 271.0
+        },
+        {
+          "d": "2026-08-24",
+          "c": 307.4
+        },
+        {
+          "d": "2026-08-27",
+          "c": 324.2
+        },
+        {
+          "d": "2026-09-01",
+          "c": 307.2
+        },
+        {
+          "d": "2026-09-04",
+          "c": 312.8
+        },
+        {
+          "d": "2026-09-09",
+          "c": 307.4
+        },
+        {
+          "d": "2026-09-14",
+          "c": 298.8
+        },
+        {
+          "d": "2026-09-17",
+          "c": 308.8
+        },
+        {
+          "d": "2026-09-22",
+          "c": 316.4
+        },
+        {
+          "d": "2026-09-25",
+          "c": 320.8
+        },
+        {
+          "d": "2026-09-30",
+          "c": 315.8
+        },
+        {
+          "d": "2026-10-05",
+          "c": 309.6
+        },
+        {
+          "d": "2026-10-08",
+          "c": 308.6
+        },
+        {
+          "d": "2026-10-13",
+          "c": 314.2
+        },
+        {
+          "d": "2026-10-16",
+          "c": 293.6
+        },
+        {
+          "d": "2026-10-21",
+          "c": 291.4
+        },
+        {
+          "d": "2026-10-26",
+          "c": 300.8
+        },
+        {
+          "d": "2026-10-29",
+          "c": 309.8
+        },
+        {
+          "d": "2026-11-03",
+          "c": 305.8
+        },
+        {
+          "d": "2026-11-06",
+          "c": 303.2
+        },
+        {
+          "d": "2026-11-11",
+          "c": 305.4
+        },
+        {
+          "d": "2026-11-16",
+          "c": 295.8
+        },
+        {
+          "d": "2026-11-19",
+          "c": 299.6
+        },
+        {
+          "d": "2026-11-24",
+          "c": 292.6
+        },
+        {
+          "d": "2026-11-27",
+          "c": 308.8
+        },
+        {
+          "d": "2026-12-02",
+          "c": 311.8
+        },
+        {
+          "d": "2026-12-07",
+          "c": 317.2
+        },
+        {
+          "d": "2026-12-10",
+          "c": 311.6
+        },
+        {
+          "d": "2026-12-15",
+          "c": 309.2
+        },
+        {
+          "d": "2026-12-18",
+          "c": 332.2
+        },
+        {
+          "d": "2026-12-23",
+          "c": 334.6
+        },
+        {
+          "d": "2026-12-30",
+          "c": 341.8
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "Investmentbolag (OK)"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.5 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 43.7 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "yellow",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.5 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "Substansvärde / Utdelning"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver -19.0 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "lato",
+      "name": "Investment AB Latour",
+      "ticker": "LATO-B.ST",
+      "sector": "Investmentbolag",
+      "currentPrice": 220.7,
+      "change1d": 0.5,
+      "change1m": -0.8,
+      "change3m": 6.2,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 81.3,
+      "peRatio": 19.1,
+      "marketCapMsek": 141098,
+      "buyScore": 69,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Investmentbolag med blankning på 0.00 % (+0.00 pp senaste 30d). Klarar samtliga aktiva spärrfilter.",
+      "fcfPerShare": 4.66,
+      "histGrowth": 6.1,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 192.5
+        },
+        {
+          "d": "2026-07-03",
+          "c": 197.55
+        },
+        {
+          "d": "2026-07-08",
+          "c": 187.1
+        },
+        {
+          "d": "2026-07-13",
+          "c": 191.45
+        },
+        {
+          "d": "2026-07-16",
+          "c": 197.35
+        },
+        {
+          "d": "2026-07-21",
+          "c": 193.3
+        },
+        {
+          "d": "2026-07-24",
+          "c": 196.35
+        },
+        {
+          "d": "2026-07-29",
+          "c": 200.4
+        },
+        {
+          "d": "2026-08-03",
+          "c": 202.8
+        },
+        {
+          "d": "2026-08-06",
+          "c": 201.3
+        },
+        {
+          "d": "2026-08-11",
+          "c": 192.7
+        },
+        {
+          "d": "2026-08-14",
+          "c": 193.65
+        },
+        {
+          "d": "2026-08-19",
+          "c": 191.25
+        },
+        {
+          "d": "2026-08-24",
+          "c": 197.25
+        },
+        {
+          "d": "2026-08-27",
+          "c": 200.8
+        },
+        {
+          "d": "2026-09-01",
+          "c": 206.9
+        },
+        {
+          "d": "2026-09-04",
+          "c": 208.6
+        },
+        {
+          "d": "2026-09-09",
+          "c": 202.1
+        },
+        {
+          "d": "2026-09-14",
+          "c": 203.3
+        },
+        {
+          "d": "2026-09-17",
+          "c": 207.9
+        },
+        {
+          "d": "2026-09-22",
+          "c": 212.6
+        },
+        {
+          "d": "2026-09-25",
+          "c": 209.0
+        },
+        {
+          "d": "2026-09-30",
+          "c": 202.1
+        },
+        {
+          "d": "2026-10-05",
+          "c": 201.9
+        },
+        {
+          "d": "2026-10-08",
+          "c": 199.6
+        },
+        {
+          "d": "2026-10-13",
+          "c": 204.5
+        },
+        {
+          "d": "2026-10-16",
+          "c": 207.4
+        },
+        {
+          "d": "2026-10-21",
+          "c": 208.2
+        },
+        {
+          "d": "2026-10-26",
+          "c": 212.1
+        },
+        {
+          "d": "2026-10-29",
+          "c": 216.2
+        },
+        {
+          "d": "2026-11-03",
+          "c": 231.8
+        },
+        {
+          "d": "2026-11-06",
+          "c": 234.6
+        },
+        {
+          "d": "2026-11-11",
+          "c": 231.5
+        },
+        {
+          "d": "2026-11-16",
+          "c": 230.5
+        },
+        {
+          "d": "2026-11-19",
+          "c": 221.8
+        },
+        {
+          "d": "2026-11-24",
+          "c": 219.9
+        },
+        {
+          "d": "2026-11-27",
+          "c": 223.2
+        },
+        {
+          "d": "2026-12-02",
+          "c": 220.0
+        },
+        {
+          "d": "2026-12-07",
+          "c": 220.3
+        },
+        {
+          "d": "2026-12-10",
+          "c": 216.9
+        },
+        {
+          "d": "2026-12-15",
+          "c": 213.5
+        },
+        {
+          "d": "2026-12-18",
+          "c": 216.7
+        },
+        {
+          "d": "2026-12-23",
+          "c": 220.1
+        },
+        {
+          "d": "2026-12-30",
+          "c": 220.7
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "Investmentbolag (OK)"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 132.6 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "Substansvärde / Utdelning"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Marknaden prisar in 19.5 % årlig FCF-tillväxt, högre än bolagets historiska takt (6.1 %).",
+        "Konjunkturavmattning eller marginalpress i kärnsegmentet kan dämpa vinsttillväxten.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    },
+    {
+      "id": "nibe",
+      "name": "NIBE Industrier AB",
+      "ticker": "NIBE-B.ST",
+      "sector": "Klimat & Energi",
+      "currentPrice": 41.49,
+      "change1d": -0.6,
+      "change1m": -8.5,
+      "change3m": -9.3,
+      "shortPct": 0.0,
+      "shortDiff": 0.0,
+      "ocfRatio": 105.5,
+      "peRatio": 28.6,
+      "marketCapMsek": 83647,
+      "buyScore": 82,
+      "action": "KÖP",
+      "vetoOk": true,
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 106 % och blankning på 0.00 % (+0.00 pp). Marknaden prisar in 10.3 % FCF-tillväxt mot historiskt 11.4 % — rimlig värdering.",
+      "fcfPerShare": 1.72,
+      "histGrowth": 11.4,
+      "priceHistory": [
+        {
+          "d": "2026-06-30",
+          "c": 36.02
+        },
+        {
+          "d": "2026-07-03",
+          "c": 35.94
+        },
+        {
+          "d": "2026-07-08",
+          "c": 33.92
+        },
+        {
+          "d": "2026-07-13",
+          "c": 35.63
+        },
+        {
+          "d": "2026-07-16",
+          "c": 36.32
+        },
+        {
+          "d": "2026-07-21",
+          "c": 36.29
+        },
+        {
+          "d": "2026-07-24",
+          "c": 37.18
+        },
+        {
+          "d": "2026-07-29",
+          "c": 37.52
+        },
+        {
+          "d": "2026-08-03",
+          "c": 38.83
+        },
+        {
+          "d": "2026-08-06",
+          "c": 40.29
+        },
+        {
+          "d": "2026-08-11",
+          "c": 39.26
+        },
+        {
+          "d": "2026-08-14",
+          "c": 38.28
+        },
+        {
+          "d": "2026-08-19",
+          "c": 37.96
+        },
+        {
+          "d": "2026-08-24",
+          "c": 42.04
+        },
+        {
+          "d": "2026-08-27",
+          "c": 43.12
+        },
+        {
+          "d": "2026-09-01",
+          "c": 42.32
+        },
+        {
+          "d": "2026-09-04",
+          "c": 43.96
+        },
+        {
+          "d": "2026-09-09",
+          "c": 44.5
+        },
+        {
+          "d": "2026-09-14",
+          "c": 43.74
+        },
+        {
+          "d": "2026-09-17",
+          "c": 42.98
+        },
+        {
+          "d": "2026-09-22",
+          "c": 45.02
+        },
+        {
+          "d": "2026-09-25",
+          "c": 45.67
+        },
+        {
+          "d": "2026-09-30",
+          "c": 45.17
+        },
+        {
+          "d": "2026-10-05",
+          "c": 45.02
+        },
+        {
+          "d": "2026-10-08",
+          "c": 43.66
+        },
+        {
+          "d": "2026-10-13",
+          "c": 43.98
+        },
+        {
+          "d": "2026-10-16",
+          "c": 44.72
+        },
+        {
+          "d": "2026-10-21",
+          "c": 44.55
+        },
+        {
+          "d": "2026-10-26",
+          "c": 44.84
+        },
+        {
+          "d": "2026-10-29",
+          "c": 45.61
+        },
+        {
+          "d": "2026-11-03",
+          "c": 46.0
+        },
+        {
+          "d": "2026-11-06",
+          "c": 44.94
+        },
+        {
+          "d": "2026-11-11",
+          "c": 44.74
+        },
+        {
+          "d": "2026-11-16",
+          "c": 46.15
+        },
+        {
+          "d": "2026-11-19",
+          "c": 44.66
+        },
+        {
+          "d": "2026-11-24",
+          "c": 44.04
+        },
+        {
+          "d": "2026-11-27",
+          "c": 45.71
+        },
+        {
+          "d": "2026-12-02",
+          "c": 44.27
+        },
+        {
+          "d": "2026-12-07",
+          "c": 44.65
+        },
+        {
+          "d": "2026-12-10",
+          "c": 43.63
+        },
+        {
+          "d": "2026-12-15",
+          "c": 42.64
+        },
+        {
+          "d": "2026-12-18",
+          "c": 42.39
+        },
+        {
+          "d": "2026-12-23",
+          "c": 41.93
+        },
+        {
+          "d": "2026-12-30",
+          "c": 41.49
+        }
+      ],
+      "veto": {
+        "ocf": {
+          "ok": true,
+          "text": "OCF/EBITDA 106 %"
+        },
+        "dilution": {
+          "ok": true,
+          "text": "Aktieantal 12m: +0.0 %"
+        },
+        "shorting": {
+          "ok": true,
+          "text": "Blankning 30d: +0.00 pp"
+        },
+        "mar": {
+          "ok": true,
+          "text": "Inga kritiska MAR"
+        },
+        "liquidity": {
+          "ok": true,
+          "text": "Dagsomsättning 223.5 MSEK"
+        }
+      },
+      "signals": {
+        "insider": {
+          "status": "yellow",
+          "label": "1. FI Insynskluster",
+          "value": "Inga affärer (30d)"
+        },
+        "short": {
+          "status": "green",
+          "label": "2. FI Blankning 30d",
+          "value": "0.00 % (+0.00 pp)"
+        },
+        "flagging": {
+          "status": "yellow",
+          "label": "3. Flaggningar",
+          "value": "Inga nya i MFN-flödet"
+        },
+        "buyback": {
+          "status": "green",
+          "label": "4. Återköp & Utspädning",
+          "value": "Aktieantal 12m: +0.0 %"
+        },
+        "cashflow": {
+          "status": "green",
+          "label": "5. Kassaflöde / ESEF",
+          "value": "OCF/EBITDA 106 %"
+        },
+        "mar": {
+          "status": "yellow",
+          "label": "6. MAR-händelser",
+          "value": "Neutralt flöde"
+        }
+      },
+      "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
+      "redFlags": [],
+      "bearCase": [
+        "Reverse DCF kräver 10.3 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
+        "Värderingen (P/E 28.6) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
+      ],
+      "insiderTrades": [],
+      "marEvents": []
+    }
+  ],
+  "outcomeLog": []
+}
