@@ -669,6 +669,7 @@ a { color: inherit; }
 .btn-ghost:hover { color: var(--text); background: var(--surface-hover); border-color: transparent; }
 
 input[type="text"],
+input[type="password"],
 input[type="number"],
 input[type="date"],
 select,
@@ -689,6 +690,50 @@ input:focus, select:focus, textarea:focus {
   box-shadow: 0 0 0 3px var(--green-bg);
 }
 textarea { resize: vertical; min-height: 78px; line-height: 1.5; }
+
+.key-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+.key-status-badge.is-saved {
+  background: var(--green-bg);
+  border-color: var(--green-border);
+  color: var(--green-bright);
+}
+.key-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-dim);
+}
+.key-status-badge.is-saved .key-status-dot { background: var(--green); }
+
+.ai-summary-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.ai-meta-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+.ai-meta-tag.is-gemini { color: var(--green-bright); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
 
 /* ==========================================================================
    SCREENER, LOGG & DATAMOTOR

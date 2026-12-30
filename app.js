@@ -6,6 +6,9 @@
 
   const STORAGE_KEY = "aktieradar_state_v2";
   const LEGACY_KEY = "aktieradar_ultra_clean_v1";
+  const GEMINI_KEY_STORAGE = "aktieradar_gemini_api_key_v1";
+  const GEMINI_DETACHED_KEY = "aktieradar_gemini_detached_v1";
+  const MATLISTAN_KEY_STORAGE = "matlista_gemini_api_key_v1";
 
   let appData = null;
   let isDemoMode = true;
@@ -20,6 +23,7 @@
     outcomeLog: [],
     customCompanies: [],
     notes: {},
+    aiCache: {},
     settings: {
       testCapital: 50000,
       maxPositionPct: 10,
@@ -266,11 +270,145 @@
         if (Array.isArray(saved.outcomeLog)) userState.outcomeLog = saved.outcomeLog;
         if (Array.isArray(saved.customCompanies)) userState.customCompanies = saved.customCompanies;
         if (saved.notes && typeof saved.notes === "object") userState.notes = saved.notes;
+        if (saved.aiCache && typeof saved.aiCache === "object") userState.aiCache = saved.aiCache;
         if (saved.settings && typeof saved.settings === "object") {
           userState.settings = { ...userState.settings, ...saved.settings };
         }
       }
     } catch (e) {}
+  }
+
+  function getGeminiKeyInfo() {
+    try {
+      const own = String(localStorage.getItem(GEMINI_KEY_STORAGE) || "").trim();
+      if (own) return { key: own, source: "local" };
+      const detached = localStorage.getItem(GEMINI_DETACHED_KEY) === "1";
+      if (!detached) {
+        const shared = String(localStorage.getItem(MATLISTAN_KEY_STORAGE) || "").trim();
+        if (shared) return { key: shared, source: "matlistan" };
+      }
+    } catch (e) {}
+    return { key: "", source: "none" };
+  }
+
+  function saveGeminiKey(val) {
+    const clean = String(val || "").trim();
+    try {
+      if (clean) {
+        localStorage.setItem(GEMINI_KEY_STORAGE, clean);
+        localStorage.removeItem(GEMINI_DETACHED_KEY);
+      } else {
+        localStorage.removeItem(GEMINI_KEY_STORAGE);
+        localStorage.setItem(GEMINI_DETACHED_KEY, "1");
+      }
+    } catch (e) {}
+  }
+
+  function applyAiCacheToCompany(c) {
+    const cached = userState.aiCache && userState.aiCache[c.id];
+    if (!cached) return c;
+    if (cached.aiSummary) c.aiSummary = cached.aiSummary;
+    if (Array.isArray(cached.bearCase) && cached.bearCase.length > 0) c.bearCase = cached.bearCase;
+    if (cached.rhetoricDiff) c.rhetoricDiff = cached.rhetoricDiff;
+    if (Array.isArray(cached.redFlags)) c.redFlags = cached.redFlags;
+    c.aiUpdatedAt = cached.updatedAt || "";
+    c.aiModel = cached.model || "Gemini";
+    return c;
+  }
+
+  async function callGeminiForCompany(company) {
+    const { key } = getGeminiKeyInfo();
+    if (!key) {
+      throw new Error("NO_KEY");
+    }
+
+    const implied = calcImpliedGrowth(company.currentPrice, company.fcfPerShare, 10, 2.5);
+    const payload = {
+      name: company.name,
+      ticker: company.ticker,
+      sector: company.sector || "",
+      currentPriceSek: company.currentPrice,
+      change1mPct: company.change1m,
+      change3mPct: company.change3m,
+      peRatio: company.peRatio,
+      ocfEbitdaPct: company.ocfRatio,
+      fcfPerShareSek: company.fcfPerShare,
+      histGrowthPct: company.histGrowth,
+      impliedFcfGrowth10yPct: implied !== null ? Number(implied.toFixed(1)) : null,
+      shortInterestPct: company.shortPct,
+      shortDiff30dPp: company.shortDiff,
+      vetoOk: company.vetoOk,
+      vetoDetails: company.veto,
+      signals: company.signals,
+      insiderTrades30d: (company.insiderTrades || []).slice(0, 6),
+      marEvents: (company.marEvents || []).slice(0, 4).map(e => `${e.date}: ${e.title}`)
+    };
+
+    const prompt =
+      "Du är en nykter, kritisk nordisk aktieanalytiker. Analysera bolagsdatan nedan på svenska. " +
+      "Returnera ENDAST giltig JSON med exakt dessa nycklar:\n" +
+      '- "aiSummary": string (2–3 korta, skarpa meningar med konkreta siffror och tydlig slutsats)\n' +
+      '- "bearCase": array med exakt 3 korta, bolagsspecifika motargument/risker på svenska\n' +
+      '- "rhetoricDiff": string (1–2 meningar som sammanfattar signalbilden från MAR-nyheter, insynshandel och blankning)\n' +
+      '- "redFlags": array med 0–2 objekt { "severity": "Hög"|"Medel"|"Låg", "title": string, "note": string, "source": "Aktieradar AI", "quote": "" } (endast verkliga risker från datan, annars tom array [])\n\n' +
+      "Data:\n" + JSON.stringify(payload);
+
+    const models = [
+      "gemini-2.5-flash",
+      "gemini-3-flash-preview",
+      "gemini-2.5-flash-lite"
+    ];
+
+    let lastError = "Kunde inte kontakta Gemini AI.";
+    for (let i = 0; i < models.length; i++) {
+      const model = models[i];
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 25000);
+      try {
+        const url = "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent?key=" + encodeURIComponent(key);
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          signal: controller.signal,
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.2,
+              responseMimeType: "application/json"
+            }
+          })
+        });
+        clearTimeout(timeoutId);
+        const data = await res.json();
+        if (!res.ok) {
+          lastError = (data && data.error && data.error.message) ? data.error.message : ("HTTP " + res.status);
+          continue;
+        }
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+        const cleaned = rawText.replace(/^```json\s*/i, "").replace(/```$/i, "").trim();
+        const parsed = JSON.parse(cleaned);
+        if (!parsed || typeof parsed.aiSummary !== "string") {
+          lastError = "Oväntat JSON-svar från Gemini.";
+          continue;
+        }
+        const entry = {
+          aiSummary: parsed.aiSummary,
+          bearCase: Array.isArray(parsed.bearCase) ? parsed.bearCase.slice(0, 3) : company.bearCase,
+          rhetoricDiff: typeof parsed.rhetoricDiff === "string" ? parsed.rhetoricDiff : company.rhetoricDiff,
+          redFlags: Array.isArray(parsed.redFlags) ? parsed.redFlags.slice(0, 3) : company.redFlags,
+          updatedAt: new Date().toISOString(),
+          model
+        };
+        userState.aiCache[company.id] = entry;
+        applyAiCacheToCompany(company);
+        saveUserState();
+        return entry;
+      } catch (err) {
+        clearTimeout(timeoutId);
+        lastError = err && err.name === "AbortError" ? "Tidsgränsen för Gemini nåddes." : (err.message || lastError);
+      }
+    }
+    throw new Error(lastError);
   }
 
   function saveUserState() {
@@ -297,6 +435,7 @@
         if (!merged.companies.some(c => c.id === cc.id)) merged.companies.push(cc);
       });
     }
+    merged.companies.forEach(applyAiCacheToCompany);
 
     if (userState.hasCustomState) {
       // Filtrera bort ev. gamla demoinnehav om vi är i LIVE-läge och de inte finns i companies
@@ -710,7 +849,30 @@
       .filter(c => !String(c.id).startsWith("custom-"))
       .map(c => `<button type="button" class="wl-chip" data-deep="${esc(c.id)}"><strong>${esc(c.name)}</strong> <span class="num text-muted">${esc(c.ticker)}</span></button>`)
       .join("");
+    renderGeminiKeyUi();
     bindCompanyClicks();
+  }
+
+  function renderGeminiKeyUi() {
+    const info = getGeminiKeyInfo();
+    const badge = document.getElementById("geminiKeyBadge");
+    const statusEl = document.getElementById("geminiKeyStatus");
+    const inputEl = document.getElementById("geminiKeyInput");
+    const removeBtn = document.getElementById("btnRemoveGeminiKey");
+    if (!badge || !statusEl || !inputEl) return;
+    const hasKey = Boolean(info.key);
+    badge.classList.toggle("is-saved", hasKey);
+    if (info.source === "matlistan") {
+      statusEl.textContent = "Sparad (från Matlistan)";
+    } else if (info.source === "local") {
+      statusEl.textContent = "Sparad";
+    } else {
+      statusEl.textContent = "Ej angiven";
+    }
+    if (document.activeElement !== inputEl) {
+      inputEl.value = info.key || "";
+    }
+    if (removeBtn) removeBtn.disabled = !hasKey;
   }
 
   function updateSettingHint() {
@@ -849,7 +1011,11 @@
         </div>
 
         <div class="price-chart-box" id="detailChartContainer"></div>
-        <p style="font-size:14px; color:var(--text-secondary); margin-top:14px; line-height:1.6;">${esc(c.aiSummary || "")}</p>
+        <div class="ai-summary-bar">
+          <span class="ai-meta-tag ${c.aiUpdatedAt ? "is-gemini" : ""}">${c.aiUpdatedAt ? `Gemini AI · ${esc(fmtDateSv(c.aiUpdatedAt))}` : "Regelbaserad sammanfattning"}</span>
+          <button class="btn btn-sm" id="deepAiBtn" type="button">${c.aiUpdatedAt ? "Uppdatera AI-analys" : "Kör Gemini AI-analys"}</button>
+        </div>
+        <p style="font-size:14px; color:var(--text-secondary); margin-top:4px; line-height:1.6;">${esc(c.aiSummary || "")}</p>
       </div>
 
       ${positionHtml}
@@ -973,6 +1139,33 @@
       userState.notes[c.id] = noteEl.value;
       saveUserState();
     });
+
+    // Kör Gemini AI-analys för detta bolag
+    const aiBtn = document.getElementById("deepAiBtn");
+    if (aiBtn) {
+      aiBtn.onclick = async () => {
+        const { key } = getGeminiKeyInfo();
+        if (!key) {
+          closeAllModals();
+          switchTab("engine");
+          const inp = document.getElementById("geminiKeyInput");
+          if (inp) { inp.focus(); inp.scrollIntoView({ behavior: "smooth", block: "center" }); }
+          toast("Lägg först in din Gemini API-nyckel under Datamotor.");
+          return;
+        }
+        aiBtn.disabled = true;
+        aiBtn.textContent = "Analyserar...";
+        try {
+          await callGeminiForCompany(c);
+          toast(`AI-analys klar för ${c.name}.`);
+          if (activeDeepId === c.id) openDeep(c.id);
+        } catch (err) {
+          toast("Gemini-fel: " + (err.message || "Kunde inte analysera."));
+          aiBtn.disabled = false;
+          aiBtn.textContent = c.aiUpdatedAt ? "Uppdatera AI-analys" : "Kör Gemini AI-analys";
+        }
+      };
+    }
 
     // Knappar i drawer
     if (owned) {
@@ -1217,6 +1410,65 @@
       }
     };
 
+    // Spara / ta bort lokal Gemini API-nyckel (samma upplägg som Matlistan)
+    document.getElementById("btnSaveGeminiKey").onclick = () => {
+      const val = (document.getElementById("geminiKeyInput").value || "").trim();
+      if (!val) {
+        toast("Klistra in din Gemini API-nyckel först.");
+        return;
+      }
+      saveGeminiKey(val);
+      renderGeminiKeyUi();
+      toast("Gemini API-nyckel sparad lokalt.");
+    };
+
+    document.getElementById("btnRemoveGeminiKey").onclick = () => {
+      saveGeminiKey("");
+      document.getElementById("geminiKeyInput").value = "";
+      renderGeminiKeyUi();
+      toast("Gemini API-nyckel borttagen från Aktieradar.");
+    };
+
+    document.getElementById("btnRunBatchAi").onclick = async () => {
+      const { key } = getGeminiKeyInfo();
+      if (!key) {
+        const inp = document.getElementById("geminiKeyInput");
+        if (inp) inp.focus();
+        toast("Lägg först in din Gemini API-nyckel ovan.");
+        return;
+      }
+      const btn = document.getElementById("btnRunBatchAi");
+      const targets = [];
+      const seen = new Set();
+      appData.holdings.forEach(h => {
+        const c = getCompany(h.companyId);
+        if (c && !seen.has(c.id)) { seen.add(c.id); targets.push(c); }
+      });
+      getTop3().forEach(c => {
+        if (!seen.has(c.id)) { seen.add(c.id); targets.push(c); }
+      });
+      if (targets.length === 0) {
+        toast("Inga bolag att analysera.");
+        return;
+      }
+      btn.disabled = true;
+      let okCount = 0;
+      for (let i = 0; i < targets.length; i++) {
+        btn.textContent = `Analyserar ${i + 1}/${targets.length}...`;
+        try {
+          await callGeminiForCompany(targets[i]);
+          okCount++;
+        } catch (err) {
+          toast(`Kunde inte analysera ${targets[i].name}: ${err.message}`);
+          break;
+        }
+      }
+      btn.disabled = false;
+      btn.textContent = "AI-analysera innehav & Topp 3";
+      renderAll();
+      if (okCount > 0) toast(`AI-analyserade ${okCount} bolag med Gemini.`);
+    };
+
     // Backup & JSON
     const fi = document.getElementById("jsonFileInput");
     const bi = document.getElementById("backupFileInput");
@@ -1254,6 +1506,7 @@
         outcomeLog: [],
         customCompanies: [],
         notes: {},
+        aiCache: {},
         settings: { testCapital: 50000, maxPositionPct: 10, theme: userState.settings.theme }
       };
       fetchLiveData(false);

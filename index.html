@@ -31,7 +31,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="style.css?v=2.0" />
+  <link rel="stylesheet" href="style.css?v=2.1" />
 </head>
 <body>
   <div id="dropOverlay" class="drop-overlay" aria-hidden="true">
@@ -266,14 +266,26 @@
         <div id="watchlistChips" class="watchlist-chips"></div>
       </div>
 
-      <div class="panel-card" style="margin-top:16px;">
-        <div class="panel-label">Valfri AI-förstärkning (Gemini API)</div>
-        <p class="panel-desc">
-          Datamotorn fungerar helt gratis utan API-nyckel. Vill du få automatiska AI-sammanfattningar och skräddarsydda Bear Cases varje kväll, lägg till en nyckel med namnet <code>GEMINI_API_KEY</code> på GitHub.
+      <div class="panel-card" style="margin-top:16px;" id="geminiSettingsCard">
+        <div class="panel-head-row" style="margin-bottom:8px;">
+          <div class="panel-label" style="margin-bottom:0;">Gemini AI-analys (lokal nyckel)</div>
+          <span class="key-status-badge" id="geminiKeyBadge">
+            <span class="key-status-dot" id="geminiKeyDot" aria-hidden="true"></span>
+            <span id="geminiKeyStatus">Ej angiven</span>
+          </span>
+        </div>
+        <p class="panel-desc" style="margin-bottom:12px;">
+          Lägg in din egen gratis Gemini API-nyckel från Google AI Studio — samma som i Matlistan funkar direkt. Nyckeln sparas enbart lokalt i din webbläsare och delas aldrig.
         </p>
+        <div class="form-group" style="margin-bottom:10px;">
+          <label for="geminiKeyInput" class="sr-only">Gemini API-nyckel</label>
+          <input type="password" id="geminiKeyInput" placeholder="Klistra in din API-nyckel (t.ex. AIza...)" autocomplete="off" />
+        </div>
         <div class="panel-actions" style="margin-top:0;">
-          <a href="https://github.com/login?return_to=%2Fandreasgrondal-ui%2FAktieradar%2Fsettings%2Fsecrets%2Factions%2Fnew" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Lägg in GEMINI_API_KEY på GitHub ↗</a>
-          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Skapa gratis nyckel i AI Studio ↗</a>
+          <button class="btn btn-sm btn-primary" id="btnSaveGeminiKey" type="button">Spara nyckel</button>
+          <button class="btn btn-sm btn-danger" id="btnRemoveGeminiKey" type="button">Ta bort</button>
+          <button class="btn btn-sm" id="btnRunBatchAi" type="button">AI-analysera innehav &amp; Topp 3</button>
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Hämta nyckel ↗</a>
         </div>
       </div>
     </section>
@@ -504,7 +516,7 @@
     </div>
   </div>
 
-  <script src="demo-data.js?v=2.0"></script>
-  <script src="app.js?v=2.0"></script>
+  <script src="demo-data.js?v=2.1"></script>
+  <script src="app.js?v=2.1"></script>
 </body>
 </html>
