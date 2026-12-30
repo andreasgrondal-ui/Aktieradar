@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T08:19:13Z",
+  "generatedAt": "2026-12-30T08:28:32Z",
   "source": "live",
   "benchmark": {
     "name": "OMXS30",
     "ticker": "^OMX",
-    "change1m": 2.9,
-    "change3m": 3.3,
+    "change1m": 2.8,
+    "change3m": 3.1,
     "history": [
       {
         "d": "2026-06-30",
@@ -269,7 +269,7 @@
       },
       {
         "d": "2026-12-30",
-        "c": 3393.25
+        "c": 3388.93
       }
     ]
   },
@@ -280,15 +280,15 @@
       "name": "Investor AB",
       "ticker": "INVE-B.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 428.75,
-      "change1d": 0.4,
-      "change1m": 2.7,
-      "change3m": 5.4,
+      "currentPrice": 428.15,
+      "change1d": 0.3,
+      "change1m": 2.6,
+      "change3m": 5.3,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 11.7,
       "peRatio": 6.1,
-      "marketCapMsek": 1313568,
+      "marketCapMsek": 1311730,
       "buyScore": 96,
       "action": "KÖP",
       "vetoOk": true,
@@ -470,7 +470,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 428.75
+          "c": 428.15
         }
       ],
       "veto": {
@@ -492,7 +492,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 1215.9 MSEK"
+          "text": "Dagsomsättning 1216.8 MSEK"
         }
       },
       "signals": {
@@ -811,7 +811,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 1023.2 MSEK"
+          "text": "Dagsomsättning 1023.8 MSEK"
         }
       },
       "signals": {
@@ -861,15 +861,15 @@
       "name": "Atlas Copco AB",
       "ticker": "ATCO-A.ST",
       "sector": "Industri",
-      "currentPrice": 195.55,
-      "change1d": -0.2,
-      "change1m": 7.0,
-      "change3m": -3.2,
+      "currentPrice": 195.35,
+      "change1d": -0.3,
+      "change1m": 6.9,
+      "change3m": -3.3,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 73.2,
-      "peRatio": 34.4,
-      "marketCapMsek": 954371,
+      "peRatio": 34.3,
+      "marketCapMsek": 953395,
       "buyScore": 82,
       "action": "KÖP",
       "vetoOk": true,
@@ -1051,7 +1051,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 195.55
+          "c": 195.35
         }
       ],
       "veto": {
@@ -1073,7 +1073,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 931.8 MSEK"
+          "text": "Dagsomsättning 932.1 MSEK"
         }
       },
       "signals": {
@@ -1112,7 +1112,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.7 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 34.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 34.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -1123,15 +1123,15 @@
       "name": "ASSA ABLOY AB",
       "ticker": "ASSA-B.ST",
       "sector": "Industri",
-      "currentPrice": 402.6,
-      "change1d": 0.2,
-      "change1m": 3.0,
-      "change3m": 13.5,
+      "currentPrice": 401.9,
+      "change1d": 0.0,
+      "change1m": 2.8,
+      "change3m": 13.3,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 83.7,
       "peRatio": 26.3,
-      "marketCapMsek": 447199,
+      "marketCapMsek": 446421,
       "buyScore": 72,
       "action": "KÖP",
       "vetoOk": true,
@@ -1313,7 +1313,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 402.6
+          "c": 401.9
         }
       ],
       "veto": {
@@ -1335,7 +1335,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 659.7 MSEK"
+          "text": "Dagsomsättning 659.9 MSEK"
         }
       },
       "signals": {
@@ -1385,15 +1385,15 @@
       "name": "Alfa Laval AB",
       "ticker": "ALFA.ST",
       "sector": "Industri",
-      "currentPrice": 548.4,
-      "change1d": 0.1,
-      "change1m": 3.8,
-      "change3m": -3.0,
+      "currentPrice": 547.6,
+      "change1d": -0.1,
+      "change1m": 3.6,
+      "change3m": -3.1,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 74.2,
-      "peRatio": 27.8,
-      "marketCapMsek": 226668,
+      "peRatio": 27.7,
+      "marketCapMsek": 226337,
       "buyScore": 67,
       "action": "KÖP",
       "vetoOk": true,
@@ -1575,7 +1575,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 548.4
+          "c": 547.6
         }
       ],
       "veto": {
@@ -1597,7 +1597,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 271.2 MSEK"
+          "text": "Dagsomsättning 271.3 MSEK"
         }
       },
       "signals": {
@@ -1636,7 +1636,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 16.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (7.8 %).",
-        "Värderingen (P/E 27.8) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 27.7) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -1647,15 +1647,15 @@
       "name": "Addtech AB",
       "ticker": "ADDT-B.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 354.0,
-      "change1d": 0.6,
-      "change1m": 8.5,
-      "change3m": 3.8,
+      "currentPrice": 353.4,
+      "change1d": 0.4,
+      "change1m": 8.3,
+      "change3m": 3.6,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 76.5,
-      "peRatio": 40.2,
-      "marketCapMsek": 95610,
+      "peRatio": 40.1,
+      "marketCapMsek": 95448,
       "buyScore": 74,
       "action": "KÖP",
       "vetoOk": true,
@@ -1837,7 +1837,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 354.0
+          "c": 353.4
         }
       ],
       "veto": {
@@ -1859,7 +1859,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 199.2 MSEK"
+          "text": "Dagsomsättning 199.3 MSEK"
         }
       },
       "signals": {
@@ -1898,7 +1898,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 16.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.4 %).",
-        "Värderingen (P/E 40.2) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 40.1) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -1924,15 +1924,15 @@
       "name": "Lagercrantz Group AB",
       "ticker": "LAGR-B.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 240.4,
-      "change1d": 0.0,
-      "change1m": 5.9,
-      "change3m": 7.2,
+      "currentPrice": 239.6,
+      "change1d": -0.3,
+      "change1m": 5.6,
+      "change3m": 6.9,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 67.5,
-      "peRatio": 37.4,
-      "marketCapMsek": 49568,
+      "peRatio": 37.3,
+      "marketCapMsek": 49403,
       "buyScore": 96,
       "action": "KÖP",
       "vetoOk": true,
@@ -2114,7 +2114,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 240.4
+          "c": 239.6
         }
       ],
       "veto": {
@@ -2175,7 +2175,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 16.8 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 37.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 37.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -2243,15 +2243,15 @@
       "name": "Lifco AB",
       "ticker": "LIFCO-B.ST",
       "sector": "Serieförvärvare",
-      "currentPrice": 315.2,
-      "change1d": 0.4,
-      "change1m": 10.0,
-      "change3m": -0.3,
+      "currentPrice": 314.6,
+      "change1d": 0.3,
+      "change1m": 9.8,
+      "change3m": -0.4,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 75.2,
-      "peRatio": 36.4,
-      "marketCapMsek": 143169,
+      "peRatio": 36.3,
+      "marketCapMsek": 142896,
       "buyScore": 72,
       "action": "KÖP",
       "vetoOk": true,
@@ -2433,7 +2433,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 315.2
+          "c": 314.6
         }
       ],
       "veto": {
@@ -2494,7 +2494,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 13.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (8.3 %).",
-        "Värderingen (P/E 36.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 36.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -2505,15 +2505,15 @@
       "name": "Indutrade AB",
       "ticker": "INDT.ST",
       "sector": "Teknikhandel",
-      "currentPrice": 271.4,
-      "change1d": -0.1,
-      "change1m": 2.1,
+      "currentPrice": 271.2,
+      "change1d": -0.2,
+      "change1m": 2.0,
       "change3m": 6.3,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 79.1,
       "peRatio": 35.2,
-      "marketCapMsek": 98877,
+      "marketCapMsek": 98804,
       "buyScore": 76,
       "action": "KÖP",
       "vetoOk": true,
@@ -2695,7 +2695,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 271.4
+          "c": 271.2
         }
       ],
       "veto": {
@@ -2767,15 +2767,15 @@
       "name": "Beijer Ref AB",
       "ticker": "BEIJ-B.ST",
       "sector": "Klimat & Kyla",
-      "currentPrice": 178.8,
-      "change1d": 0.6,
-      "change1m": 10.4,
-      "change3m": 20.5,
+      "currentPrice": 178.4,
+      "change1d": 0.3,
+      "change1m": 10.1,
+      "change3m": 20.2,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 103.8,
-      "peRatio": 36.6,
-      "marketCapMsek": 90652,
+      "peRatio": 36.5,
+      "marketCapMsek": 90449,
       "buyScore": 88,
       "action": "KÖP",
       "vetoOk": true,
@@ -2957,7 +2957,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 178.8
+          "c": 178.4
         }
       ],
       "veto": {
@@ -3018,7 +3018,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 11.9 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 36.6) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 36.5) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -3029,15 +3029,15 @@
       "name": "Sectra AB",
       "ticker": "SECT-B.ST",
       "sector": "Hälsovård & Tech",
-      "currentPrice": 427.4,
-      "change1d": 1.0,
-      "change1m": 11.7,
-      "change3m": 48.5,
+      "currentPrice": 427.0,
+      "change1d": 0.9,
+      "change1m": 11.5,
+      "change3m": 48.4,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 121.0,
-      "peRatio": 119.4,
-      "marketCapMsek": 82346,
+      "peRatio": 119.3,
+      "marketCapMsek": 82269,
       "buyScore": 78,
       "action": "KÖP",
       "vetoOk": true,
@@ -3219,7 +3219,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 427.4
+          "c": 427.0
         }
       ],
       "veto": {
@@ -3280,7 +3280,7 @@
       "redFlags": [],
       "bearCase": [
         "Marknaden prisar in 32.7 % årlig FCF-tillväxt, högre än bolagets historiska takt (30.0 %).",
-        "Värderingen (P/E 119.4) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 119.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -3299,15 +3299,15 @@
       "name": "Mycronic AB",
       "ticker": "MYCR.ST",
       "sector": "Teknik",
-      "currentPrice": 319.8,
-      "change1d": 1.8,
-      "change1m": 12.6,
-      "change3m": -3.4,
+      "currentPrice": 319.2,
+      "change1d": 1.7,
+      "change1m": 12.4,
+      "change3m": -3.6,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 81.4,
       "peRatio": 32.0,
-      "marketCapMsek": 62455,
+      "marketCapMsek": 62338,
       "buyScore": 82,
       "action": "KÖP",
       "vetoOk": true,
@@ -3489,7 +3489,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 319.8
+          "c": 319.2
         }
       ],
       "veto": {
@@ -3561,15 +3561,15 @@
       "name": "Vitec Software Group AB",
       "ticker": "VIT-B.ST",
       "sector": "Mjukvara",
-      "currentPrice": 294.0,
-      "change1d": 0.6,
-      "change1m": -2.3,
-      "change3m": 16.4,
+      "currentPrice": 294.6,
+      "change1d": 0.8,
+      "change1m": -2.1,
+      "change3m": 16.6,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 99.5,
       "peRatio": 24.8,
-      "marketCapMsek": 11644,
+      "marketCapMsek": 11668,
       "buyScore": 88,
       "action": "KÖP",
       "vetoOk": true,
@@ -3751,7 +3751,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 294.0
+          "c": 294.6
         }
       ],
       "veto": {
@@ -3823,15 +3823,15 @@
       "name": "Sweco AB",
       "ticker": "SWEC-B.ST",
       "sector": "Teknikkonsult",
-      "currentPrice": 150.7,
-      "change1d": 0.7,
-      "change1m": 7.6,
-      "change3m": 16.9,
+      "currentPrice": 150.3,
+      "change1d": 0.5,
+      "change1m": 7.3,
+      "change3m": 16.6,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 90.2,
       "peRatio": 22.9,
-      "marketCapMsek": 54439,
+      "marketCapMsek": 54294,
       "buyScore": 94,
       "action": "KÖP",
       "vetoOk": true,
@@ -4013,7 +4013,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 150.7
+          "c": 150.3
         }
       ],
       "veto": {
@@ -4142,15 +4142,15 @@
       "name": "AQ Group AB",
       "ticker": "AQ.ST",
       "sector": "Industri",
-      "currentPrice": 254.4,
-      "change1d": 0.5,
+      "currentPrice": 254.6,
+      "change1d": 0.6,
       "change1m": 16.0,
-      "change3m": 9.7,
+      "change3m": 9.8,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 62.8,
-      "peRatio": 30.9,
-      "marketCapMsek": 23337,
+      "peRatio": 31.0,
+      "marketCapMsek": 23355,
       "buyScore": 29,
       "action": "UNDVIK",
       "vetoOk": false,
@@ -4332,7 +4332,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 254.4
+          "c": 254.6
         }
       ],
       "veto": {
@@ -4401,7 +4401,7 @@
       ],
       "bearCase": [
         "Marknaden prisar in 31.6 % årlig FCF-tillväxt, högre än bolagets historiska takt (21.3 %).",
-        "Värderingen (P/E 30.9) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 31.0) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [
@@ -4420,15 +4420,15 @@
       "name": "Munters Group AB",
       "ticker": "MTRS.ST",
       "sector": "Klimat & Datacenter",
-      "currentPrice": 144.9,
-      "change1d": 1.3,
-      "change1m": 10.1,
-      "change3m": 11.1,
+      "currentPrice": 143.75,
+      "change1d": 0.5,
+      "change1m": 9.2,
+      "change3m": 10.3,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 82.3,
-      "peRatio": 50.1,
-      "marketCapMsek": 26450,
+      "peRatio": 49.7,
+      "marketCapMsek": 26240,
       "buyScore": 67,
       "action": "KÖP",
       "vetoOk": true,
@@ -4610,7 +4610,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 144.9
+          "c": 143.75
         }
       ],
       "veto": {
@@ -4632,7 +4632,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 132.8 MSEK"
+          "text": "Dagsomsättning 133.0 MSEK"
         }
       },
       "signals": {
@@ -4670,8 +4670,8 @@
       "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
       "redFlags": [],
       "bearCase": [
-        "Marknaden prisar in 37.9 % årlig FCF-tillväxt, högre än bolagets historiska takt (17.8 %).",
-        "Värderingen (P/E 50.1) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Marknaden prisar in 37.8 % årlig FCF-tillväxt, högre än bolagets historiska takt (17.8 %).",
+        "Värderingen (P/E 49.7) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
@@ -4682,15 +4682,15 @@
       "name": "Hemnet Group AB",
       "ticker": "HEM.ST",
       "sector": "Digital plattform",
-      "currentPrice": 47.22,
-      "change1d": -1.0,
-      "change1m": -12.6,
-      "change3m": -25.9,
+      "currentPrice": 47.16,
+      "change1d": -1.2,
+      "change1m": -12.7,
+      "change3m": -26.0,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 79.3,
       "peRatio": 12.3,
-      "marketCapMsek": 4223,
+      "marketCapMsek": 4218,
       "buyScore": 73,
       "action": "KÖP",
       "vetoOk": true,
@@ -4872,7 +4872,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 47.22
+          "c": 47.16
         }
       ],
       "veto": {
@@ -4944,15 +4944,15 @@
       "name": "Bure Equity AB",
       "ticker": "BURE.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 341.8,
-      "change1d": 1.7,
-      "change1m": 14.1,
-      "change3m": 9.0,
+      "currentPrice": 341.6,
+      "change1d": 1.6,
+      "change1m": 14.0,
+      "change3m": 8.9,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 5.3,
       "peRatio": 3.9,
-      "marketCapMsek": 25360,
+      "marketCapMsek": 25345,
       "buyScore": 91,
       "action": "KÖP",
       "vetoOk": true,
@@ -5134,7 +5134,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 341.8
+          "c": 341.6
         }
       ],
       "veto": {
@@ -5156,7 +5156,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 43.7 MSEK"
+          "text": "Dagsomsättning 43.8 MSEK"
         }
       },
       "signals": {
@@ -5214,15 +5214,15 @@
       "name": "Investment AB Latour",
       "ticker": "LATO-B.ST",
       "sector": "Investmentbolag",
-      "currentPrice": 221.0,
-      "change1d": 0.6,
-      "change1m": -0.6,
-      "change3m": 6.4,
+      "currentPrice": 220.6,
+      "change1d": 0.5,
+      "change1m": -0.8,
+      "change3m": 6.2,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 81.3,
       "peRatio": 19.1,
-      "marketCapMsek": 141289,
+      "marketCapMsek": 141034,
       "buyScore": 69,
       "action": "KÖP",
       "vetoOk": true,
@@ -5404,7 +5404,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 221.0
+          "c": 220.6
         }
       ],
       "veto": {
@@ -5476,15 +5476,15 @@
       "name": "NIBE Industrier AB",
       "ticker": "NIBE-B.ST",
       "sector": "Klimat & Energi",
-      "currentPrice": 41.62,
-      "change1d": -0.2,
-      "change1m": -8.2,
-      "change3m": -9.0,
+      "currentPrice": 41.46,
+      "change1d": -0.6,
+      "change1m": -8.6,
+      "change3m": -9.4,
       "shortPct": 0.0,
       "shortDiff": 0.0,
       "ocfRatio": 105.5,
-      "peRatio": 28.3,
-      "marketCapMsek": 83909,
+      "peRatio": 28.2,
+      "marketCapMsek": 83586,
       "buyScore": 82,
       "action": "KÖP",
       "vetoOk": true,
@@ -5666,7 +5666,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 41.62
+          "c": 41.46
         }
       ],
       "veto": {
@@ -5688,7 +5688,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 223.5 MSEK"
+          "text": "Dagsomsättning 223.6 MSEK"
         }
       },
       "signals": {
@@ -5727,7 +5727,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.3 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Värderingen (P/E 28.3) lämnar begränsad marginal för tillfälliga vinstmissar.",
+        "Värderingen (P/E 28.2) lämnar begränsad marginal för tillfälliga vinstmissar.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
