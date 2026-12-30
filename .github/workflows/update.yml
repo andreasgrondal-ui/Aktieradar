@@ -1,0 +1,39 @@
+name: Aktieradar Nightly Update
+
+on:
+  schedule:
+    # Måndag-fredag kl. 18:30 UTC (19:30 CET / 20:30 CEST)
+    - cron: "30 18 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checka ut repo
+        uses: actions/checkout@v4
+
+      - name: Installera Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installera beroenden
+        run: pip install -r requirements.txt
+
+      - name: Kör datamotor
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python update_data.py
+
+      - name: Committa och pusha uppdaterad data
+        run: |
+          git config user.name "Aktieradar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dashboard_data.json short_snapshots.json || true
+          git diff --staged --quiet || git commit -m "Uppdatera marknadsdata $(date -u +'%Y-%m-%d')"
+          git push

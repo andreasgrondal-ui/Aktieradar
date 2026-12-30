@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="sv" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090D14" id="themeColorMeta" />
+  <meta name="description" content="Aktieradar – Nordisk aktiebevakning med 5-stegs spärrfilter, FI-insynshandel, blankning, Reverse DCF och automatisk 0-kronors datamotor." />
+  <meta name="application-name" content="Aktieradar" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Aktieradar" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
+  <title>Aktieradar – Nordisk Aktiebevakning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("aktieradar_state_v2");
+        var theme = "dark";
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && parsed.settings && parsed.settings.theme === "light") theme = "light";
+        }
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("themeColorMeta");
+        if (meta) meta.setAttribute("content", theme === "light" ? "#F5F7FA" : "#090D14");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=2.0" />
+</head>
+<body>
+  <div id="dropOverlay" class="drop-overlay" aria-hidden="true">
+    <div class="drop-card">
+      <div class="drop-title">Släpp JSON-fil här</div>
+      <div class="drop-sub">Stöder dashboard_data.json och Aktieradar säkerhetskopia</div>
+    </div>
+  </div>
+
+  <div id="toastWrap" class="toast-wrap" role="status" aria-live="polite"></div>
+  <input type="file" id="jsonFileInput" accept=".json,application/json" style="display:none;" />
+  <input type="file" id="backupFileInput" accept=".json,application/json" style="display:none;" />
+
+  <!-- TOPPMENY -->
+  <header class="header">
+    <div class="header-inner" id="headerInner">
+      <div class="brand">
+        <img src="assets/icon-192.png" alt="" class="brand-icon" width="26" height="26" />
+        <div class="brand-text">
+          <h1 class="brand-title">Aktieradar</h1>
+        </div>
+        <span id="statusPill" class="status-pill" title="Datakälla">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="statusText">DEMO</span>
+        </span>
+      </div>
+
+      <nav class="nav desktop-nav" role="tablist" aria-label="Huvudmeny">
+        <button class="nav-btn active" data-tab="overview" role="tab" aria-selected="true" id="navOverview">Översikt</button>
+        <button class="nav-btn" data-tab="all" role="tab" aria-selected="false" id="navAll">Alla bolag</button>
+        <button class="nav-btn" data-tab="log" role="tab" aria-selected="false" id="navLog">Utfallslogg</button>
+        <button class="nav-btn" data-tab="engine" role="tab" aria-selected="false" id="navEngine">Datamotor</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="btnRefreshData" class="icon-btn" title="Hämta senaste data" aria-label="Hämta senaste data">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+            <path d="M16 16h5v5" />
+          </svg>
+        </button>
+        <button type="button" id="btnThemeToggle" class="icon-btn" title="Byt färgtema" aria-label="Växla mellan mörkt och ljust läge">
+          <span id="themeIcon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main" id="mainContainer">
+    <!-- ======================================================================
+         FLIK 1: ÖVERSIKT
+         ====================================================================== -->
+    <section id="tab-overview" class="tab-panel active" aria-label="Översikt">
+      <div id="portfolioStrip" class="portfolio-strip" style="display:none;"></div>
+
+      <div class="section">
+        <div class="section-head">
+          <h2 class="section-title">Mina innehav</h2>
+          <button class="btn-link" id="btnQuickAddHolding" type="button">+ Lägg till innehav</button>
+        </div>
+        <div id="holdingsList"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <h2 class="section-title">Köp nu — Topp 3</h2>
+          <span class="section-meta" id="top3Meta">Veto-godkända</span>
+        </div>
+        <div id="top3List" class="buy-stack"></div>
+      </div>
+
+      <footer class="data-footer" id="dataFooter"></footer>
+    </section>
+
+    <!-- ======================================================================
+         FLIK 2: ALLA BOLAG (SCREENER)
+         ====================================================================== -->
+    <section id="tab-all" class="tab-panel" aria-label="Alla bolag">
+      <div class="view-head">
+        <div>
+          <h2 class="view-title">Alla bolag</h2>
+          <p class="view-sub" id="allCountSub">Screener över bevakningslistan</p>
+        </div>
+        <div class="view-actions">
+          <button class="btn btn-sm btn-primary" id="btnAddManual" type="button">+ Eget innehav</button>
+        </div>
+      </div>
+
+      <div class="screener-toolbar">
+        <div class="search-wrap">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input type="text" id="allSearch" placeholder="Sök bolag, ticker eller sektor..." aria-label="Sök bolag" />
+        </div>
+        <div class="sort-wrap">
+          <label for="allSort" class="sr-only">Sortera efter</label>
+          <select id="allSort" aria-label="Sortera bolag">
+            <option value="score">Sortera: Poäng</option>
+            <option value="change1m">Sortera: 1M utveckling</option>
+            <option value="short">Sortera: Lägst blankning</option>
+            <option value="price">Sortera: Kurs</option>
+            <option value="name">Sortera: Namn A–Ö</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-chips" id="screenerFilters" role="group" aria-label="Filtrera bolag">
+        <button class="chip active" data-filter="all" type="button">Alla</button>
+        <button class="chip" data-filter="buyable" type="button">Köpbara (Veto OK)</button>
+        <button class="chip" data-filter="owned" type="button">Innehav</button>
+        <button class="chip" data-filter="insider" type="button">Insynsköp</button>
+        <button class="chip" data-filter="veto" type="button">Veto Stop</button>
+      </div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Bolag</th>
+              <th class="hide-xs">Trend 30d</th>
+              <th>Status</th>
+              <th class="num-col">Poäng</th>
+              <th class="num-col hide-sm">1M</th>
+              <th class="num-col hide-md">Blankning</th>
+              <th class="num-col">Kurs</th>
+            </tr>
+          </thead>
+          <tbody id="allTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FLIK 3: UTFALLSLOGG
+         ====================================================================== -->
+    <section id="tab-log" class="tab-panel" aria-label="Utfallslogg">
+      <div class="view-head">
+        <div>
+          <h2 class="view-title">Utfallslogg &amp; Alfa</h2>
+          <p class="view-sub">Följ upp varje köp mot Stockholmsbörsen (OMXSGI / OMXS30)</p>
+        </div>
+        <div class="view-actions">
+          <button class="btn btn-sm" id="btnExportCsv" type="button">Exportera CSV</button>
+          <button class="btn btn-sm btn-primary" id="btnNewLog" type="button">+ Logga post</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="logKpis"></div>
+      <div id="logChartCard" class="chart-card" style="display:none;"></div>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Datum</th>
+              <th>Bolag</th>
+              <th>Status</th>
+              <th class="num-col">Köp</th>
+              <th class="num-col">Nu / Sälj</th>
+              <th class="num-col">Utfall</th>
+              <th class="num-col hide-sm">OMX</th>
+              <th class="num-col">Alfa</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="logTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FLIK 4: DATAMOTOR & INSTÄLLNINGAR
+         ====================================================================== -->
+    <section id="tab-engine" class="tab-panel" aria-label="Datamotor och inställningar">
+      <div class="view-head">
+        <div>
+          <h2 class="view-title">Datamotor &amp; Inställningar</h2>
+          <p class="view-sub">Automatisk 0-kronors uppdatering via GitHub Actions, FI, MFN &amp; Yahoo Finance</p>
+        </div>
+      </div>
+
+      <div class="engine-grid">
+        <div class="panel-card">
+          <div class="panel-label">Live-status</div>
+          <div id="engineStatusBody"></div>
+          <div class="panel-actions">
+            <a href="https://github.com/andreasgrondal-ui/Aktieradar/actions/workflows/update.yml" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Kör uppdatering på GitHub ↗</a>
+            <button class="btn btn-sm" id="btnEngineRefresh" type="button">Ladda om data</button>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-label">Orderregler &amp; Riskhantering</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="setCapital">Testkapital (SEK)</label>
+              <input type="number" id="setCapital" min="1000" step="1000" />
+            </div>
+            <div class="form-group">
+              <label for="setMaxPct">Max per bolag (%)</label>
+              <input type="number" id="setMaxPct" min="1" max="100" step="1" />
+            </div>
+          </div>
+          <div class="setting-hint" id="settingHint"></div>
+        </div>
+      </div>
+
+      <div class="panel-card" style="margin-top:16px;">
+        <div class="panel-label">Säkerhetskopia, synk &amp; datafiler</div>
+        <p class="panel-desc">Dina innehav, anteckningar och din utfallslogg sparas lokalt i webbläsaren. Exportera en säkerhetskopia för att flytta mellan mobil och dator.</p>
+        <div class="engine-actions">
+          <button class="btn btn-sm btn-primary" id="btnExportBackup" type="button">Exportera säkerhetskopia</button>
+          <button class="btn btn-sm" id="btnImportBackup" type="button">Importera säkerhetskopia</button>
+          <button class="btn btn-sm" id="btnLoadJson" type="button">Ladda dashboard_data.json</button>
+          <button class="btn btn-sm" id="btnExportJson" type="button">Exportera aktuell JSON</button>
+          <button class="btn btn-sm btn-ghost" id="btnResetDemo" type="button">Återställ lokala ändringar</button>
+        </div>
+      </div>
+
+      <div class="panel-card" style="margin-top:16px;">
+        <div class="panel-head-row">
+          <div>
+            <div class="panel-label" style="margin-bottom:2px;">Bevakningslista</div>
+            <p class="panel-desc" style="margin-bottom:0;">Uppdateras automatiskt vardagar kl. 19:30 CET. Redigera <code>watchlist.json</code> på GitHub för att lägga till eller ta bort bolag.</p>
+          </div>
+          <a href="https://github.com/andreasgrondal-ui/Aktieradar/edit/main/watchlist.json" target="_blank" rel="noopener noreferrer" class="btn btn-sm">Redigera på GitHub ↗</a>
+        </div>
+        <div id="watchlistChips" class="watchlist-chips"></div>
+      </div>
+
+      <div class="panel-card" style="margin-top:16px;">
+        <div class="panel-label">Valfri AI-förstärkning (Gemini API)</div>
+        <p class="panel-desc" style="margin-bottom:0;">
+          Datamotorn fungerar helt gratis utan API-nyckel. Vill du få automatiska AI-sammanfattningar och skräddarsydda Bear Cases varje kväll, lägg till <code>GEMINI_API_KEY</code> under
+          <a href="https://github.com/andreasgrondal-ui/Aktieradar/settings/secrets/actions" target="_blank" rel="noopener noreferrer" class="inline-link">Repository Secrets på GitHub ↗</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBIL BOTTENMENY -->
+  <nav class="bottom-nav" role="tablist" aria-label="Mobilmeny">
+    <button class="bnav-btn active" data-tab="overview" role="tab" aria-selected="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 12 18 6" />
+        <circle cx="12" cy="12" r="3" />
+      </svg>
+      <span>Översikt</span>
+    </button>
+    <button class="bnav-btn" data-tab="all" role="tab" aria-selected="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="8" y1="6" x2="21" y2="6" />
+        <line x1="8" y1="12" x2="21" y2="12" />
+        <line x1="8" y1="18" x2="21" y2="18" />
+        <line x1="3" y1="6" x2="3.01" y2="6" />
+        <line x1="3" y1="12" x2="3.01" y2="12" />
+        <line x1="3" y1="18" x2="3.01" y2="18" />
+      </svg>
+      <span>Bolag</span>
+    </button>
+    <button class="bnav-btn" data-tab="log" role="tab" aria-selected="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+        <polyline points="16 7 22 7 22 13" />
+      </svg>
+      <span>Logg</span>
+    </button>
+    <button class="bnav-btn" data-tab="engine" role="tab" aria-selected="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3" />
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+      </svg>
+      <span>Motor</span>
+    </button>
+  </nav>
+
+  <!-- ========================================================================
+       SLIDE-OVER PANEL: BESLUTSUNDERLAG
+       ======================================================================== -->
+  <div class="backdrop drawer-wrap" id="deepBackdrop" role="dialog" aria-modal="true" aria-labelledby="deepTitle">
+    <div class="modal drawer">
+      <div class="modal-head">
+        <div class="drawer-head-info">
+          <div class="modal-title" id="deepTitle">Bolag</div>
+          <div class="text-muted num drawer-sub" id="deepSub"></div>
+        </div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseDeep" type="button" aria-label="Stäng panel">Stäng ✕</button>
+      </div>
+      <div class="modal-body" id="deepBody"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: MARKERA SOM KÖPT / REDIGERA INNEHAV
+       ======================================================================== -->
+  <div class="backdrop" id="buyBackdrop" role="dialog" aria-modal="true" aria-labelledby="buyTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title" id="buyTitle">Markera som köpt</div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseBuy" type="button" aria-label="Stäng">✕</button>
+      </div>
+      <form id="buyForm">
+        <input type="hidden" id="buyId" />
+        <input type="hidden" id="buyMode" value="new" />
+        <div class="modal-body">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="buyPrice">Köpkurs / GAV (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="buyPrice" required />
+            </div>
+            <div class="form-group">
+              <label for="buyShares">Antal aktier</label>
+              <input type="number" step="1" min="1" id="buyShares" placeholder="100" required />
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="buyDate">Köpdatum</label>
+            <input type="date" id="buyDate" required />
+          </div>
+          <div class="modal-calc-hint num" id="buyCalcHint"></div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" type="button" id="btnCancelBuy">Avbryt</button>
+          <button class="btn btn-primary" type="submit" id="buySubmitBtn">Bekräfta köp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: SÄLJ / TA BORT INNEHAV
+       ======================================================================== -->
+  <div class="backdrop" id="sellBackdrop" role="dialog" aria-modal="true" aria-labelledby="sellTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title" id="sellTitle">Sälj innehav</div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseSell" type="button" aria-label="Stäng">✕</button>
+      </div>
+      <form id="sellForm">
+        <input type="hidden" id="sellId" />
+        <div class="modal-body">
+          <div class="form-row">
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="sellPrice">Säljkurs (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="sellPrice" required />
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="sellOmx">OMX sedan köp (%)</label>
+              <input type="number" step="0.1" id="sellOmx" value="0.0" required />
+            </div>
+          </div>
+          <div class="modal-calc-hint num" id="sellCalcHint"></div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" type="button" id="btnCancelSell">Avbryt</button>
+          <button class="btn btn-danger" type="submit">Bekräfta sälj</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: LÄGG TILL EGET INNEHAV
+       ======================================================================== -->
+  <div class="backdrop" id="manualBackdrop" role="dialog" aria-modal="true" aria-labelledby="manualModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title" id="manualModalTitle">Lägg till innehav</div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseManual" type="button" aria-label="Stäng">✕</button>
+      </div>
+      <form id="manualForm">
+        <div class="modal-body">
+          <div class="form-group" id="manualPickWrap">
+            <label for="manPick">Välj från bevakningslistan (eller fyll i eget nedan)</label>
+            <select id="manPick">
+              <option value="">— Eget bolag —</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="manName">Bolagsnamn</label>
+            <input type="text" id="manName" placeholder="T.ex. Investor AB" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="manTicker">Ticker</label>
+              <input type="text" id="manTicker" placeholder="INVE-B.ST" required />
+            </div>
+            <div class="form-group">
+              <label for="manShares">Antal aktier</label>
+              <input type="number" step="1" min="1" id="manShares" value="50" required />
+            </div>
+          </div>
+          <div class="form-row" style="margin-bottom:0;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="manBuy">Köpkurs (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="manBuy" required />
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="manCur">Nuvarande kurs (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="manCur" required />
+            </div>
+          </div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" type="button" id="btnCancelManual">Avbryt</button>
+          <button class="btn btn-primary" type="submit">Lägg till</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: REDIGERA / LOGGA UTFALLSPOST
+       ======================================================================== -->
+  <div class="backdrop" id="logBackdrop" role="dialog" aria-modal="true" aria-labelledby="logModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title" id="logModalTitle">Logga post</div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseLogModal" type="button" aria-label="Stäng">✕</button>
+      </div>
+      <form id="logForm">
+        <input type="hidden" id="logEditId" />
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="logCompany">Bolag</label>
+            <input type="text" id="logCompany" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="logDate">Köpdatum</label>
+              <input type="date" id="logDate" required />
+            </div>
+            <div class="form-group">
+              <label for="logStatus">Status</label>
+              <select id="logStatus">
+                <option value="Öppen">Öppen</option>
+                <option value="Stängd">Stängd</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="logEntry">Köpkurs (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="logEntry" required />
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label for="logCurrent">Nu / Säljkurs (SEK)</label>
+              <input type="number" step="0.01" min="0.01" id="logCurrent" required />
+            </div>
+          </div>
+          <div class="form-group" style="margin-top:12px; margin-bottom:0;">
+            <label for="logOmx">OMX utveckling sedan köp (%)</label>
+            <input type="number" step="0.1" id="logOmx" value="0.0" required />
+          </div>
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-danger btn-sm" type="button" id="btnDeleteLog" style="margin-right:auto; display:none;">Ta bort</button>
+          <button class="btn btn-ghost" type="button" id="btnCancelLogModal">Avbryt</button>
+          <button class="btn btn-primary" type="submit">Spara</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="demo-data.js?v=2.0"></script>
+  <script src="app.js?v=2.0"></script>
+</body>
+</html>

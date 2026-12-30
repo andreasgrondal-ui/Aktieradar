@@ -1,0 +1,22 @@
+[
+  { "id": "inve", "name": "Investor AB", "ticker": "INVE-B.ST", "fi_name": "Investor", "sector": "Investmentbolag", "investmentCompany": true },
+  { "id": "volv", "name": "AB Volvo", "ticker": "VOLV-B.ST", "fi_name": "Volvo", "sector": "Industri" },
+  { "id": "atco", "name": "Atlas Copco AB", "ticker": "ATCO-A.ST", "fi_name": "Atlas Copco", "sector": "Industri" },
+  { "id": "assa", "name": "ASSA ABLOY AB", "ticker": "ASSA-B.ST", "fi_name": "ASSA ABLOY", "sector": "Industri" },
+  { "id": "alfa", "name": "Alfa Laval AB", "ticker": "ALFA.ST", "fi_name": "Alfa Laval", "sector": "Industri" },
+  { "id": "addt", "name": "Addtech AB", "ticker": "ADDT-B.ST", "fi_name": "Addtech", "sector": "Teknikhandel" },
+  { "id": "lagr", "name": "Lagercrantz Group AB", "ticker": "LAGR-B.ST", "fi_name": "Lagercrantz", "sector": "Teknikhandel" },
+  { "id": "lifc", "name": "Lifco AB", "ticker": "LIFCO-B.ST", "fi_name": "Lifco", "sector": "Serieförvärvare" },
+  { "id": "indt", "name": "Indutrade AB", "ticker": "INDT.ST", "fi_name": "Indutrade", "sector": "Teknikhandel" },
+  { "id": "beij", "name": "Beijer Ref AB", "ticker": "BEIJ-B.ST", "fi_name": "Beijer Ref", "sector": "Klimat & Kyla" },
+  { "id": "sect", "name": "Sectra AB", "ticker": "SECT-B.ST", "fi_name": "Sectra", "sector": "Hälsovård & Tech" },
+  { "id": "mycr", "name": "Mycronic AB", "ticker": "MYCR.ST", "fi_name": "Mycronic", "sector": "Teknik" },
+  { "id": "vitb", "name": "Vitec Software Group AB", "ticker": "VIT-B.ST", "fi_name": "Vitec Software", "sector": "Mjukvara" },
+  { "id": "swec", "name": "Sweco AB", "ticker": "SWEC-B.ST", "fi_name": "Sweco", "sector": "Teknikkonsult" },
+  { "id": "aqgr", "name": "AQ Group AB", "ticker": "AQ.ST", "fi_name": "AQ Group", "sector": "Industri" },
+  { "id": "munt", "name": "Munters Group AB", "ticker": "MTRS.ST", "fi_name": "Munters", "sector": "Klimat & Datacenter" },
+  { "id": "hemn", "name": "Hemnet Group AB", "ticker": "HEM.ST", "fi_name": "Hemnet", "sector": "Digital plattform" },
+  { "id": "bure", "name": "Bure Equity AB", "ticker": "BURE.ST", "fi_name": "Bure", "sector": "Investmentbolag", "investmentCompany": true },
+  { "id": "lato", "name": "Investment AB Latour", "ticker": "LATO-B.ST", "fi_name": "Latour", "sector": "Investmentbolag", "investmentCompany": true },
+  { "id": "nibe", "name": "NIBE Industrier AB", "ticker": "NIBE-B.ST", "fi_name": "NIBE", "sector": "Klimat & Energi" }
+]
