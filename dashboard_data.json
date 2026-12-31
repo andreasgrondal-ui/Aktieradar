@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:27:57Z",
+  "generatedAt": "2026-12-31T19:19:20Z",
   "source": "live",
   "benchmark": {
     "name": "OMXS30",
@@ -492,7 +492,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 1166.4 MSEK"
+          "text": "Dagsomsättning 1167.3 MSEK"
         }
       },
       "signals": {
@@ -811,7 +811,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 924.4 MSEK"
+          "text": "Dagsomsättning 925.3 MSEK"
         }
       },
       "signals": {
@@ -1073,7 +1073,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 851.8 MSEK"
+          "text": "Dagsomsättning 852.6 MSEK"
         }
       },
       "signals": {
@@ -1335,7 +1335,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 591.6 MSEK"
+          "text": "Dagsomsättning 592.1 MSEK"
         }
       },
       "signals": {
@@ -1597,7 +1597,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 248.4 MSEK"
+          "text": "Dagsomsättning 248.6 MSEK"
         }
       },
       "signals": {
@@ -1859,7 +1859,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 175.0 MSEK"
+          "text": "Dagsomsättning 175.1 MSEK"
         }
       },
       "signals": {
@@ -2455,7 +2455,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 111.5 MSEK"
+          "text": "Dagsomsättning 111.8 MSEK"
         }
       },
       "signals": {
@@ -2717,7 +2717,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 95.5 MSEK"
+          "text": "Dagsomsättning 95.7 MSEK"
         }
       },
       "signals": {
@@ -2979,7 +2979,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 149.1 MSEK"
+          "text": "Dagsomsättning 149.2 MSEK"
         }
       },
       "signals": {
@@ -3241,7 +3241,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 100.9 MSEK"
+          "text": "Dagsomsättning 101.0 MSEK"
         }
       },
       "signals": {
@@ -4035,7 +4035,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 53.0 MSEK"
+          "text": "Dagsomsättning 53.1 MSEK"
         }
       },
       "signals": {
@@ -4354,7 +4354,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 20.1 MSEK"
+          "text": "Dagsomsättning 20.2 MSEK"
         }
       },
       "signals": {
@@ -4632,7 +4632,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 123.3 MSEK"
+          "text": "Dagsomsättning 123.6 MSEK"
         }
       },
       "signals": {
@@ -5426,7 +5426,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 108.9 MSEK"
+          "text": "Dagsomsättning 109.0 MSEK"
         }
       },
       "signals": {
@@ -5480,15 +5480,15 @@
       "change1d": 0.0,
       "change1m": -9.2,
       "change3m": -8.2,
-      "shortPct": 6.58,
-      "shortDiff": 0.0,
+      "shortPct": 6.56,
+      "shortDiff": -0.02,
       "ocfRatio": 105.5,
       "peRatio": 28.6,
       "marketCapMsek": 83667,
-      "buyScore": 74,
+      "buyScore": 84,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 106 % och blankning på 6.58 % (+0.00 pp). Marknaden prisar in 10.3 % FCF-tillväxt mot historiskt 11.4 % — rimlig värdering.",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 106 % och blankning på 6.56 % (-0.02 pp). Marknaden prisar in 10.3 % FCF-tillväxt mot historiskt 11.4 % — rimlig värdering.",
       "fcfPerShare": 1.72,
       "histGrowth": 11.4,
       "priceHistory": [
@@ -5680,7 +5680,7 @@
         },
         "shorting": {
           "ok": true,
-          "text": "Blankning 30d: +0.00 pp"
+          "text": "Blankning 30d: -0.02 pp"
         },
         "mar": {
           "ok": true,
@@ -5688,7 +5688,7 @@
         },
         "liquidity": {
           "ok": true,
-          "text": "Dagsomsättning 207.2 MSEK"
+          "text": "Dagsomsättning 207.3 MSEK"
         }
       },
       "signals": {
@@ -5700,7 +5700,7 @@
         "short": {
           "status": "green",
           "label": "2. FI Blankning 30d",
-          "value": "6.58 % (+0.00 pp)"
+          "value": "6.56 % (-0.02 pp)"
         },
         "flagging": {
           "status": "yellow",
@@ -5727,7 +5727,7 @@
       "redFlags": [],
       "bearCase": [
         "Reverse DCF kräver 10.3 % årlig kassaflödestillväxt i 10 år vid 10 % WACC.",
-        "Aktien har registrerad blankning på 6.58 %, vilket indikerar skepsis hos korta aktörer.",
+        "Aktien har registrerad blankning på 6.56 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
       "insiderTrades": [],
