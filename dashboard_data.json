@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:19:20Z",
+  "generatedAt": "2027-01-01T19:20:54Z",
   "source": "live",
   "benchmark": {
     "name": "OMXS30",
@@ -606,7 +606,7 @@
       "shortPct": 4.4,
       "shortDiff": 0.0,
       "ocfRatio": 88.4,
-      "peRatio": 18.4,
+      "peRatio": 18.8,
       "marketCapMsek": 720249,
       "buyScore": 64,
       "action": "BEHÅLL",
@@ -1131,12 +1131,12 @@
       "shortDiff": 0.0,
       "ocfRatio": 83.7,
       "peRatio": 26.3,
-      "marketCapMsek": 0,
+      "marketCapMsek": 446643,
       "buyScore": 64,
       "action": "BEHÅLL",
       "vetoOk": true,
       "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 84 % och blankning på 0.90 % (+0.00 pp). Klarar samtliga aktiva spärrfilter.",
-      "fcfPerShare": 0.0,
+      "fcfPerShare": 18.25,
       "histGrowth": 6.9,
       "priceHistory": [
         {
@@ -1373,7 +1373,7 @@
       "rhetoricDiff": "Lägg till GEMINI_API_KEY under GitHub Secrets för automatisk AI-förstärkning av analyserna.",
       "redFlags": [],
       "bearCase": [
-        "Fritt kassaflöde ger inte entydigt DCF-stöd — bedöm substansvärde och skuldsättning manuellt.",
+        "Marknaden prisar in 9.0 % årlig FCF-tillväxt, högre än bolagets historiska takt (6.9 %).",
         "Aktien har registrerad blankning på 0.90 %, vilket indikerar skepsis hos korta aktörer.",
         "Kontrollera alltid senaste kvartalsrapporten (kassaflöde, orderbok och skuldsättning) före kvällsorder."
       ],
@@ -1392,7 +1392,7 @@
       "shortPct": 1.0,
       "shortDiff": 0.0,
       "ocfRatio": 74.2,
-      "peRatio": 27.7,
+      "peRatio": 27.6,
       "marketCapMsek": 225593,
       "buyScore": 59,
       "action": "BEHÅLL",
@@ -3036,7 +3036,7 @@
       "shortPct": 0.58,
       "shortDiff": 0.0,
       "ocfRatio": 121.0,
-      "peRatio": 118.2,
+      "peRatio": 118.8,
       "marketCapMsek": 81961,
       "buyScore": 70,
       "action": "KÖP",
@@ -3306,7 +3306,7 @@
       "shortPct": 0.84,
       "shortDiff": 0.0,
       "ocfRatio": 81.4,
-      "peRatio": 31.1,
+      "peRatio": 31.7,
       "marketCapMsek": 61869,
       "buyScore": 74,
       "action": "KÖP",
@@ -3835,7 +3835,7 @@
       "buyScore": 94,
       "action": "KÖP",
       "vetoOk": true,
-      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 90 % och blankning på 0.00 % (+0.00 pp). Positiv insynssignal med 10 köpare (+2.22 MSEK senaste 30d).",
+      "aiSummary": "Kassaflödeskonvertering (OCF/EBITDA) på 90 % och blankning på 0.00 % (+0.00 pp). Positiv insynssignal med 7 köpare (+1.36 MSEK senaste 30d).",
       "fcfPerShare": 8.52,
       "histGrowth": 6.6,
       "priceHistory": [
@@ -4042,7 +4042,7 @@
         "insider": {
           "status": "green",
           "label": "1. FI Insynskluster",
-          "value": "10 köpare (+2.22 MSEK)"
+          "value": "7 köpare (+1.36 MSEK)"
         },
         "short": {
           "status": "green",
@@ -4149,7 +4149,7 @@
       "shortPct": 0.61,
       "shortDiff": 0.0,
       "ocfRatio": 62.8,
-      "peRatio": 31.2,
+      "peRatio": 30.9,
       "marketCapMsek": 23282,
       "buyScore": 21,
       "action": "UNDVIK",
@@ -4689,7 +4689,7 @@
       "shortPct": 13.31,
       "shortDiff": 0.0,
       "ocfRatio": 79.3,
-      "peRatio": 12.2,
+      "peRatio": 12.1,
       "marketCapMsek": 4155,
       "buyScore": 65,
       "action": "KÖP",
@@ -4952,7 +4952,7 @@
       "shortDiff": 0.0,
       "ocfRatio": 5.3,
       "peRatio": 3.9,
-      "marketCapMsek": 25316,
+      "marketCapMsek": 25212,
       "buyScore": 83,
       "action": "KÖP",
       "vetoOk": true,
@@ -5483,7 +5483,7 @@
       "shortPct": 6.56,
       "shortDiff": -0.02,
       "ocfRatio": 105.5,
-      "peRatio": 28.6,
+      "peRatio": 28.2,
       "marketCapMsek": 83667,
       "buyScore": 84,
       "action": "KÖP",
